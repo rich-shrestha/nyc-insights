@@ -1,94 +1,94 @@
 {
- "generated_at": "2026-12-07T13:40:48+00:00",
+ "generated_at": "2026-12-14T19:29:06+00:00",
  "period": {
-  "start": "2025-12-07",
-  "end": "2026-12-07"
+  "start": "2025-12-14",
+  "end": "2026-12-14"
  },
  "dataset": "erm2-nwe9",
  "query": {
   "$select": "community_board, complaint_type, count(*) AS n",
-  "$where": "created_date >= '2025-12-07T00:00:00' AND created_date < '2026-12-07T00:00:00'",
+  "$where": "created_date >= '2025-12-14T00:00:00' AND created_date < '2026-12-14T00:00:00'",
   "$group": "community_board, complaint_type",
   "$order": "n DESC",
   "$limit": 50000
  },
- "total_requests": 3976081,
- "unmapped_requests": 72217,
+ "total_requests": 3982001,
+ "unmapped_requests": 72885,
  "citywide_top": [
   {
    "type": "Illegal Parking",
-   "count": 629128,
-   "share": 0.1582
+   "count": 633716,
+   "share": 0.1591
   },
   {
    "type": "Noise - Residential",
-   "count": 393039,
-   "share": 0.0989
+   "count": 382201,
+   "share": 0.096
   },
   {
    "type": "HEAT/HOT WATER",
-   "count": 330561,
-   "share": 0.0831
+   "count": 314058,
+   "share": 0.0789
   },
   {
    "type": "Blocked Driveway",
-   "count": 196458,
-   "share": 0.0494
+   "count": 197282,
+   "share": 0.0495
   },
   {
    "type": "Noise - Street/Sidewalk",
-   "count": 175883,
-   "share": 0.0442
+   "count": 177278,
+   "share": 0.0445
   },
   {
    "type": "UNSANITARY CONDITION",
-   "count": 138673,
-   "share": 0.0349
+   "count": 134927,
+   "share": 0.0339
   },
   {
    "type": "Street Condition",
-   "count": 124692,
-   "share": 0.0314
+   "count": 125300,
+   "share": 0.0315
   },
   {
    "type": "PLUMBING",
-   "count": 84405,
-   "share": 0.0212
+   "count": 82189,
+   "share": 0.0206
   },
   {
    "type": "Abandoned Vehicle",
-   "count": 73461,
-   "share": 0.0185
+   "count": 74336,
+   "share": 0.0187
   },
   {
    "type": "Dirty Condition",
-   "count": 70513,
-   "share": 0.0177
+   "count": 70859,
+   "share": 0.0178
   },
   {
    "type": "PAINT/PLASTER",
-   "count": 68901,
-   "share": 0.0173
+   "count": 67110,
+   "share": 0.0169
   },
   {
    "type": "Snow or Ice",
-   "count": 63910,
-   "share": 0.0161
+   "count": 63854,
+   "share": 0.016
   },
   {
    "type": "Noise",
-   "count": 62756,
-   "share": 0.0158
+   "count": 63473,
+   "share": 0.0159
   },
   {
    "type": "Noise - Commercial",
-   "count": 61093,
+   "count": 61494,
    "share": 0.0154
   },
   {
-   "type": "Water System",
-   "count": 59385,
-   "share": 0.0149
+   "type": "Traffic Signal Condition",
+   "count": 59106,
+   "share": 0.0148
   }
  ],
  "neighborhoods": [
@@ -96,74 +96,74 @@
    "id": "Bronx CD1",
    "name": "Mott Haven & Melrose",
    "borough": "Bronx",
-   "total": 51856,
+   "total": 52041,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 7489,
-     "share": 0.1444
+     "count": 7533,
+     "share": 0.1448
     },
     {
      "type": "Illegal Parking",
-     "count": 6688,
-     "share": 0.129
+     "count": 6730,
+     "share": 0.1293
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 6568,
-     "share": 0.1267
+     "count": 6211,
+     "share": 0.1193
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3100,
-     "share": 0.0598
+     "count": 3116,
+     "share": 0.0599
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3088,
-     "share": 0.0595
+     "count": 2988,
+     "share": 0.0574
     },
     {
      "type": "PLUMBING",
-     "count": 1990,
-     "share": 0.0384
+     "count": 1941,
+     "share": 0.0373
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1469,
-     "share": 0.0283
+     "count": 1437,
+     "share": 0.0276
     },
     {
      "type": "Blocked Driveway",
-     "count": 1273,
-     "share": 0.0245
+     "count": 1295,
+     "share": 0.0249
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1246,
-     "share": 0.024
+     "count": 1215,
+     "share": 0.0233
     },
     {
      "type": "Water System",
-     "count": 1128,
-     "share": 0.0218
+     "count": 1118,
+     "share": 0.0215
     }
    ],
    "distinctive": [
     {
-     "type": "Elevator",
-     "count": 752,
-     "x_citywide": 2.26
-    },
-    {
      "type": "APPLIANCE",
-     "count": 772,
+     "count": 751,
      "x_citywide": 2.24
     },
     {
-     "type": "GENERAL",
-     "count": 1069,
-     "x_citywide": 1.81
+     "type": "Elevator",
+     "count": 743,
+     "x_citywide": 2.23
+    },
+    {
+     "type": "Unsanitary Condition",
+     "count": 222,
+     "x_citywide": 1.88
     }
    ]
   },
@@ -171,74 +171,74 @@
    "id": "Bronx CD2",
    "name": "Hunts Point & Longwood",
    "borough": "Bronx",
-   "total": 29561,
+   "total": 29666,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 4770,
-     "share": 0.1614
+     "count": 4537,
+     "share": 0.1529
     },
     {
      "type": "Noise - Residential",
-     "count": 2942,
-     "share": 0.0995
-    },
-    {
-     "type": "UNSANITARY CONDITION",
-     "count": 2200,
-     "share": 0.0744
+     "count": 2950,
+     "share": 0.0994
     },
     {
      "type": "Illegal Parking",
-     "count": 2175,
+     "count": 2184,
      "share": 0.0736
     },
     {
+     "type": "UNSANITARY CONDITION",
+     "count": 2141,
+     "share": 0.0722
+    },
+    {
      "type": "Noise - Street/Sidewalk",
-     "count": 1677,
+     "count": 1681,
      "share": 0.0567
     },
     {
      "type": "PLUMBING",
-     "count": 1434,
-     "share": 0.0485
+     "count": 1409,
+     "share": 0.0475
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1248,
-     "share": 0.0422
+     "count": 1213,
+     "share": 0.0409
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1008,
-     "share": 0.0341
+     "count": 969,
+     "share": 0.0327
     },
     {
      "type": "Blocked Driveway",
      "count": 926,
-     "share": 0.0313
+     "share": 0.0312
     },
     {
      "type": "WATER LEAK",
-     "count": 739,
-     "share": 0.025
+     "count": 724,
+     "share": 0.0244
     }
    ],
    "distinctive": [
     {
      "type": "APPLIANCE",
-     "count": 501,
+     "count": 487,
      "x_citywide": 2.55
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1008,
-     "x_citywide": 2.51
+     "count": 969,
+     "x_citywide": 2.49
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1248,
-     "x_citywide": 2.44
+     "count": 1213,
+     "x_citywide": 2.43
     }
    ]
   },
@@ -246,74 +246,74 @@
    "id": "Bronx CD3",
    "name": "Morrisania & Crotona",
    "borough": "Bronx",
-   "total": 62178,
+   "total": 62032,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 14378,
-     "share": 0.2312
+     "count": 14368,
+     "share": 0.2316
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 7172,
-     "share": 0.1153
+     "count": 6777,
+     "share": 0.1093
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 5810,
-     "share": 0.0934
-    },
-    {
-     "type": "UNSANITARY CONDITION",
-     "count": 3653,
-     "share": 0.0588
+     "count": 5827,
+     "share": 0.0939
     },
     {
      "type": "Illegal Parking",
-     "count": 3582,
-     "share": 0.0576
+     "count": 3600,
+     "share": 0.058
+    },
+    {
+     "type": "UNSANITARY CONDITION",
+     "count": 3568,
+     "share": 0.0575
     },
     {
      "type": "PLUMBING",
-     "count": 2200,
-     "share": 0.0354
-    },
-    {
-     "type": "DOOR/WINDOW",
-     "count": 1733,
-     "share": 0.0279
+     "count": 2120,
+     "share": 0.0342
     },
     {
      "type": "Blocked Driveway",
-     "count": 1732,
-     "share": 0.0279
+     "count": 1725,
+     "share": 0.0278
+    },
+    {
+     "type": "DOOR/WINDOW",
+     "count": 1661,
+     "share": 0.0268
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1684,
-     "share": 0.0271
+     "count": 1641,
+     "share": 0.0265
     },
     {
      "type": "Non-Emergency Police Matter",
-     "count": 1326,
-     "share": 0.0213
+     "count": 1301,
+     "share": 0.021
     }
    ],
    "distinctive": [
     {
      "type": "Drinking",
-     "count": 330,
-     "x_citywide": 4.7
+     "count": 325,
+     "x_citywide": 4.6
     },
     {
      "type": "Non-Emergency Police Matter",
-     "count": 1326,
-     "x_citywide": 3.57
+     "count": 1301,
+     "x_citywide": 3.52
     },
     {
      "type": "Elevator",
-     "count": 1000,
-     "x_citywide": 2.51
+     "count": 1005,
+     "x_citywide": 2.53
     }
    ]
   },
@@ -321,73 +321,73 @@
    "id": "Bronx CD4",
    "name": "Highbridge & Concourse",
    "borough": "Bronx",
-   "total": 95314,
+   "total": 95373,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 16094,
-     "share": 0.1689
+     "count": 15211,
+     "share": 0.1595
     },
     {
      "type": "Noise - Residential",
-     "count": 9966,
-     "share": 0.1046
+     "count": 10004,
+     "share": 0.1049
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 8223,
-     "share": 0.0863
+     "count": 8282,
+     "share": 0.0868
     },
     {
      "type": "Illegal Parking",
-     "count": 8074,
-     "share": 0.0847
+     "count": 8220,
+     "share": 0.0862
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 7140,
-     "share": 0.0749
+     "count": 6920,
+     "share": 0.0726
     },
     {
      "type": "PLUMBING",
-     "count": 4794,
-     "share": 0.0503
+     "count": 4678,
+     "share": 0.049
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 3778,
-     "share": 0.0396
+     "count": 3678,
+     "share": 0.0386
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2556,
-     "share": 0.0268
+     "count": 2488,
+     "share": 0.0261
     },
     {
      "type": "WATER LEAK",
-     "count": 2462,
-     "share": 0.0258
+     "count": 2399,
+     "share": 0.0252
     },
     {
      "type": "Water System",
-     "count": 2029,
-     "share": 0.0213
+     "count": 2016,
+     "share": 0.0211
     }
    ],
    "distinctive": [
     {
      "type": "Elevator",
-     "count": 1490,
-     "x_citywide": 2.44
+     "count": 1501,
+     "x_citywide": 2.45
     },
     {
      "type": "PLUMBING",
-     "count": 4794,
-     "x_citywide": 2.37
+     "count": 4678,
+     "x_citywide": 2.38
     },
     {
      "type": "FLOORING/STAIRS",
-     "count": 1754,
+     "count": 1702,
      "x_citywide": 2.36
     }
    ]
@@ -396,74 +396,74 @@
    "id": "Bronx CD5",
    "name": "Fordham & University Heights",
    "borough": "Bronx",
-   "total": 91796,
+   "total": 92401,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 13276,
-     "share": 0.1446
+     "count": 12634,
+     "share": 0.1367
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 11727,
-     "share": 0.1278
+     "count": 11771,
+     "share": 0.1274
     },
     {
      "type": "Noise - Residential",
-     "count": 11049,
-     "share": 0.1204
+     "count": 11222,
+     "share": 0.1214
     },
     {
      "type": "Illegal Parking",
-     "count": 8242,
-     "share": 0.0898
+     "count": 8308,
+     "share": 0.0899
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 5860,
-     "share": 0.0638
+     "count": 5698,
+     "share": 0.0617
     },
     {
      "type": "PLUMBING",
-     "count": 4135,
-     "share": 0.045
+     "count": 4031,
+     "share": 0.0436
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 3864,
-     "share": 0.0421
+     "count": 3756,
+     "share": 0.0406
     },
     {
      "type": "WATER LEAK",
-     "count": 2468,
-     "share": 0.0269
+     "count": 2398,
+     "share": 0.026
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2371,
-     "share": 0.0258
+     "count": 2302,
+     "share": 0.0249
     },
     {
      "type": "Blocked Driveway",
-     "count": 2230,
-     "share": 0.0243
+     "count": 2251,
+     "share": 0.0244
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 11727,
-     "x_citywide": 2.89
+     "count": 11771,
+     "x_citywide": 2.86
     },
     {
      "type": "FLOORING/STAIRS",
-     "count": 1883,
-     "x_citywide": 2.64
+     "count": 1825,
+     "x_citywide": 2.62
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 3864,
-     "x_citywide": 2.43
+     "count": 3756,
+     "x_citywide": 2.41
     }
    ]
   },
@@ -471,74 +471,74 @@
    "id": "Bronx CD6",
    "name": "Belmont & East Tremont",
    "borough": "Bronx",
-   "total": 54789,
+   "total": 54783,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 8228,
-     "share": 0.1502
+     "count": 7779,
+     "share": 0.142
     },
     {
      "type": "Noise - Residential",
-     "count": 7058,
-     "share": 0.1288
+     "count": 7087,
+     "share": 0.1294
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 4544,
-     "share": 0.0829
+     "count": 4367,
+     "share": 0.0797
     },
     {
      "type": "Illegal Parking",
-     "count": 3966,
-     "share": 0.0724
+     "count": 4006,
+     "share": 0.0731
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3700,
-     "share": 0.0675
+     "count": 3715,
+     "share": 0.0678
     },
     {
      "type": "PLUMBING",
-     "count": 2527,
-     "share": 0.0461
+     "count": 2415,
+     "share": 0.0441
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2206,
-     "share": 0.0403
-    },
-    {
-     "type": "DOOR/WINDOW",
-     "count": 1739,
-     "share": 0.0317
+     "count": 2133,
+     "share": 0.0389
     },
     {
      "type": "Blocked Driveway",
-     "count": 1647,
-     "share": 0.0301
+     "count": 1661,
+     "share": 0.0303
+    },
+    {
+     "type": "DOOR/WINDOW",
+     "count": 1653,
+     "share": 0.0302
     },
     {
      "type": "WATER LEAK",
-     "count": 1562,
-     "share": 0.0285
+     "count": 1495,
+     "share": 0.0273
     }
    ],
    "distinctive": [
     {
      "type": "APPLIANCE",
-     "count": 1033,
-     "x_citywide": 2.84
+     "count": 994,
+     "x_citywide": 2.82
+    },
+    {
+     "type": "Unsanitary Condition",
+     "count": 337,
+     "x_citywide": 2.71
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 4544,
-     "x_citywide": 2.38
-    },
-    {
-     "type": "DOOR/WINDOW",
-     "count": 1739,
-     "x_citywide": 2.34
+     "count": 4367,
+     "x_citywide": 2.35
     }
    ]
   },
@@ -546,73 +546,73 @@
    "id": "Bronx CD7",
    "name": "Kingsbridge Heights & Bedford Park",
    "borough": "Bronx",
-   "total": 85495,
+   "total": 85725,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 17558,
-     "share": 0.2054
+     "count": 16575,
+     "share": 0.1934
     },
     {
      "type": "Noise - Residential",
-     "count": 10360,
-     "share": 0.1212
+     "count": 10476,
+     "share": 0.1222
     },
     {
      "type": "Illegal Parking",
-     "count": 6810,
-     "share": 0.0797
+     "count": 6852,
+     "share": 0.0799
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 5625,
-     "share": 0.0658
+     "count": 5636,
+     "share": 0.0657
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 5451,
-     "share": 0.0638
+     "count": 5309,
+     "share": 0.0619
     },
     {
      "type": "PLUMBING",
-     "count": 3744,
-     "share": 0.0438
+     "count": 3636,
+     "share": 0.0424
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 3465,
-     "share": 0.0405
+     "count": 3385,
+     "share": 0.0395
     },
     {
      "type": "Blocked Driveway",
-     "count": 2626,
-     "share": 0.0307
+     "count": 2652,
+     "share": 0.0309
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2401,
-     "share": 0.0281
+     "count": 2333,
+     "share": 0.0272
     },
     {
      "type": "WATER LEAK",
-     "count": 2121,
-     "share": 0.0248
+     "count": 2079,
+     "share": 0.0243
     }
    ],
    "distinctive": [
     {
      "type": "Heat/Hot Water",
-     "count": 650,
-     "x_citywide": 2.52
+     "count": 1451,
+     "x_citywide": 2.85
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 17558,
-     "x_citywide": 2.47
+     "count": 16575,
+     "x_citywide": 2.45
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 3465,
+     "count": 3385,
      "x_citywide": 2.34
     }
    ]
@@ -621,74 +621,74 @@
    "id": "Bronx CD8",
    "name": "Riverdale & Fieldston",
    "borough": "Bronx",
-   "total": 59142,
+   "total": 59334,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 13359,
-     "share": 0.2259
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 7076,
-     "share": 0.1196
+     "count": 13431,
+     "share": 0.2264
     },
     {
      "type": "Noise - Residential",
-     "count": 6831,
-     "share": 0.1155
+     "count": 6905,
+     "share": 0.1164
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 6640,
+     "share": 0.1119
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3151,
-     "share": 0.0533
+     "count": 3152,
+     "share": 0.0531
     },
     {
      "type": "Blocked Driveway",
-     "count": 2114,
-     "share": 0.0357
+     "count": 2137,
+     "share": 0.036
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2098,
-     "share": 0.0355
+     "count": 2010,
+     "share": 0.0339
     },
     {
      "type": "Street Condition",
-     "count": 1741,
-     "share": 0.0294
+     "count": 1740,
+     "share": 0.0293
     },
     {
      "type": "PLUMBING",
-     "count": 1488,
-     "share": 0.0252
+     "count": 1444,
+     "share": 0.0243
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1305,
-     "share": 0.0221
+     "count": 1263,
+     "share": 0.0213
     },
     {
      "type": "Dirty Condition",
-     "count": 983,
-     "share": 0.0166
+     "count": 992,
+     "share": 0.0167
     }
    ],
    "distinctive": [
     {
      "type": "Indoor Air Quality",
-     "count": 364,
-     "x_citywide": 2.19
+     "count": 369,
+     "x_citywide": 2.21
     },
     {
      "type": "Elevator",
      "count": 641,
-     "x_citywide": 1.69
+     "x_citywide": 1.68
     },
     {
-     "type": "HEAT/HOT WATER",
-     "count": 7076,
-     "x_citywide": 1.44
+     "type": "Illegal Parking",
+     "count": 13431,
+     "x_citywide": 1.42
     }
    ]
   },
@@ -696,74 +696,74 @@
    "id": "Bronx CD9",
    "name": "Parkchester & Soundview",
    "borough": "Bronx",
-   "total": 72814,
+   "total": 73121,
    "top": [
     {
+     "type": "Illegal Parking",
+     "count": 9728,
+     "share": 0.133
+    },
+    {
      "type": "HEAT/HOT WATER",
-     "count": 10245,
-     "share": 0.1407
+     "count": 9717,
+     "share": 0.1329
     },
     {
      "type": "Noise - Residential",
-     "count": 9611,
-     "share": 0.132
-    },
-    {
-     "type": "Illegal Parking",
-     "count": 9579,
-     "share": 0.1316
+     "count": 9676,
+     "share": 0.1323
     },
     {
      "type": "Blocked Driveway",
-     "count": 3864,
-     "share": 0.0531
+     "count": 3893,
+     "share": 0.0532
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3267,
-     "share": 0.0449
+     "count": 3218,
+     "share": 0.044
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3007,
-     "share": 0.0413
+     "count": 3012,
+     "share": 0.0412
     },
     {
      "type": "PLUMBING",
-     "count": 2664,
-     "share": 0.0366
+     "count": 2628,
+     "share": 0.0359
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1950,
-     "share": 0.0268
+     "count": 1916,
+     "share": 0.0262
     },
     {
      "type": "Water System",
-     "count": 1844,
-     "share": 0.0253
+     "count": 1832,
+     "share": 0.0251
     },
     {
      "type": "Street Condition",
-     "count": 1515,
-     "share": 0.0208
+     "count": 1531,
+     "share": 0.0209
     }
    ],
    "distinctive": [
     {
      "type": "Violation of Park Rules",
-     "count": 318,
-     "x_citywide": 3.55
+     "count": 322,
+     "x_citywide": 3.58
+    },
+    {
+     "type": "Heat/Hot Water",
+     "count": 802,
+     "x_citywide": 1.85
     },
     {
      "type": "Elevator",
-     "count": 854,
-     "x_citywide": 1.83
-    },
-    {
-     "type": "PLUMBING",
-     "count": 2664,
-     "x_citywide": 1.72
+     "count": 848,
+     "x_citywide": 1.81
     }
    ]
   },
@@ -771,74 +771,74 @@
    "id": "Bronx CD10",
    "name": "Throgs Neck & Co-op City",
    "borough": "Bronx",
-   "total": 47015,
+   "total": 47263,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 11703,
-     "share": 0.2489
+     "count": 11795,
+     "share": 0.2496
     },
     {
      "type": "Noise - Residential",
-     "count": 3891,
-     "share": 0.0828
+     "count": 3933,
+     "share": 0.0832
     },
     {
      "type": "Blocked Driveway",
-     "count": 3164,
-     "share": 0.0673
+     "count": 3178,
+     "share": 0.0672
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2791,
-     "share": 0.0594
+     "count": 2624,
+     "share": 0.0555
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2218,
-     "share": 0.0472
+     "count": 2250,
+     "share": 0.0476
     },
     {
      "type": "Street Condition",
      "count": 1398,
-     "share": 0.0297
+     "share": 0.0296
     },
     {
      "type": "Street Light Condition",
-     "count": 1087,
-     "share": 0.0231
+     "count": 1108,
+     "share": 0.0234
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1086,
-     "share": 0.0231
+     "count": 1096,
+     "share": 0.0232
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1063,
-     "share": 0.0226
+     "count": 1032,
+     "share": 0.0218
     },
     {
      "type": "Snow or Ice",
-     "count": 953,
-     "share": 0.0203
+     "count": 952,
+     "share": 0.0201
     }
    ],
    "distinctive": [
     {
      "type": "Abandoned Vehicle",
-     "count": 2218,
+     "count": 2250,
      "x_citywide": 2.55
     },
     {
      "type": "Street Light Condition",
-     "count": 1087,
+     "count": 1108,
      "x_citywide": 2.24
     },
     {
      "type": "Derelict Vehicles",
-     "count": 863,
-     "x_citywide": 2.07
+     "count": 859,
+     "x_citywide": 2.06
     }
    ]
   },
@@ -846,74 +846,74 @@
    "id": "Bronx CD11",
    "name": "Morris Park & Pelham Parkway",
    "borough": "Bronx",
-   "total": 55436,
+   "total": 56071,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 8242,
-     "share": 0.1487
+     "count": 8284,
+     "share": 0.1477
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 6941,
-     "share": 0.1252
+     "count": 6578,
+     "share": 0.1173
     },
     {
      "type": "Noise - Residential",
-     "count": 6240,
-     "share": 0.1126
+     "count": 6256,
+     "share": 0.1116
     },
     {
      "type": "Blocked Driveway",
-     "count": 3692,
-     "share": 0.0666
+     "count": 3731,
+     "share": 0.0665
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2251,
-     "share": 0.0406
+     "count": 2197,
+     "share": 0.0392
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1957,
+     "count": 1977,
      "share": 0.0353
     },
     {
      "type": "Street Condition",
-     "count": 1452,
+     "count": 1471,
      "share": 0.0262
     },
     {
      "type": "PLUMBING",
-     "count": 1432,
-     "share": 0.0258
+     "count": 1386,
+     "share": 0.0247
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1379,
-     "share": 0.0249
+     "count": 1344,
+     "share": 0.024
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1217,
-     "share": 0.022
+     "count": 1216,
+     "share": 0.0217
     }
    ],
    "distinctive": [
     {
      "type": "Drug Activity",
      "count": 270,
-     "x_citywide": 2.17
+     "x_citywide": 2.14
     },
     {
      "type": "Heat/Hot Water",
-     "count": 309,
-     "x_citywide": 1.85
+     "count": 628,
+     "x_citywide": 1.88
     },
     {
-     "type": "SAFETY",
-     "count": 352,
-     "x_citywide": 1.69
+     "type": "Unsanitary Condition",
+     "count": 232,
+     "x_citywide": 1.82
     }
    ]
   },
@@ -921,74 +921,74 @@
    "id": "Bronx CD12",
    "name": "Williamsbridge & Wakefield",
    "borough": "Bronx",
-   "total": 101522,
+   "total": 88413,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 29164,
-     "share": 0.2873
+     "count": 15964,
+     "share": 0.1806
     },
     {
      "type": "Illegal Parking",
-     "count": 11407,
-     "share": 0.1124
+     "count": 11380,
+     "share": 0.1287
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 10850,
-     "share": 0.1069
+     "count": 10384,
+     "share": 0.1174
     },
     {
      "type": "Blocked Driveway",
-     "count": 6816,
-     "share": 0.0671
+     "count": 6837,
+     "share": 0.0773
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 4051,
-     "share": 0.0399
+     "count": 3908,
+     "share": 0.0442
     },
     {
      "type": "PLUMBING",
-     "count": 2545,
-     "share": 0.0251
-    },
-    {
-     "type": "PAINT/PLASTER",
-     "count": 1927,
-     "share": 0.019
+     "count": 2473,
+     "share": 0.028
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1873,
-     "share": 0.0184
+     "count": 1885,
+     "share": 0.0213
+    },
+    {
+     "type": "PAINT/PLASTER",
+     "count": 1852,
+     "share": 0.0209
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1649,
-     "share": 0.0162
+     "count": 1659,
+     "share": 0.0188
     },
     {
      "type": "Street Condition",
-     "count": 1588,
-     "share": 0.0156
+     "count": 1595,
+     "share": 0.018
     }
    ],
    "distinctive": [
     {
-     "type": "Noise - Residential",
-     "count": 29164,
-     "x_citywide": 2.91
-    },
-    {
      "type": "Water Conservation",
-     "count": 285,
-     "x_citywide": 1.73
+     "count": 286,
+     "x_citywide": 1.99
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1532,
-     "x_citywide": 1.7
+     "count": 1522,
+     "x_citywide": 1.95
+    },
+    {
+     "type": "Noise - Residential",
+     "count": 15964,
+     "x_citywide": 1.88
     }
    ]
   },
@@ -996,74 +996,74 @@
    "id": "Brooklyn CD1",
    "name": "Williamsburg & Greenpoint",
    "borough": "Brooklyn",
-   "total": 101911,
+   "total": 102625,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 21589,
-     "share": 0.2118
+     "count": 21819,
+     "share": 0.2126
     },
     {
      "type": "Noise - Residential",
-     "count": 9001,
-     "share": 0.0883
+     "count": 9104,
+     "share": 0.0887
     },
     {
      "type": "Noise - Commercial",
-     "count": 5059,
+     "count": 5090,
      "share": 0.0496
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 4981,
-     "share": 0.0489
+     "count": 5032,
+     "share": 0.049
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 4925,
-     "share": 0.0483
+     "count": 4699,
+     "share": 0.0458
     },
     {
      "type": "Blocked Driveway",
-     "count": 3708,
-     "share": 0.0364
+     "count": 3722,
+     "share": 0.0363
     },
     {
      "type": "Noise",
-     "count": 2826,
-     "share": 0.0277
+     "count": 2871,
+     "share": 0.028
     },
     {
      "type": "Dirty Condition",
-     "count": 2647,
+     "count": 2666,
      "share": 0.026
     },
     {
      "type": "Street Condition",
-     "count": 2645,
-     "share": 0.026
+     "count": 2660,
+     "share": 0.0259
     },
     {
      "type": "Graffiti",
-     "count": 2360,
-     "share": 0.0232
+     "count": 2317,
+     "share": 0.0226
     }
    ],
    "distinctive": [
     {
      "type": "Animal in a Park",
-     "count": 944,
-     "x_citywide": 6.23
+     "count": 965,
+     "x_citywide": 6.25
     },
     {
      "type": "Graffiti",
-     "count": 2360,
-     "x_citywide": 5.48
+     "count": 2317,
+     "x_citywide": 5.4
     },
     {
      "type": "Noise - Commercial",
-     "count": 5059,
-     "x_citywide": 3.23
+     "count": 5090,
+     "x_citywide": 3.21
     }
    ]
   },
@@ -1071,73 +1071,73 @@
    "id": "Brooklyn CD2",
    "name": "Downtown Brooklyn, Fort Greene & Brooklyn Heights",
    "borough": "Brooklyn",
-   "total": 82719,
+   "total": 83517,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 30772,
-     "share": 0.372
+     "count": 31235,
+     "share": 0.374
     },
     {
      "type": "Noise - Residential",
-     "count": 6880,
-     "share": 0.0832
+     "count": 6920,
+     "share": 0.0829
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3930,
-     "share": 0.0475
+     "count": 3957,
+     "share": 0.0474
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3330,
-     "share": 0.0403
+     "count": 3196,
+     "share": 0.0383
     },
     {
      "type": "Noise",
-     "count": 2238,
-     "share": 0.0271
+     "count": 2259,
+     "share": 0.027
     },
     {
      "type": "Vendor Enforcement",
-     "count": 1823,
-     "share": 0.022
+     "count": 1852,
+     "share": 0.0222
     },
     {
      "type": "Street Condition",
-     "count": 1780,
-     "share": 0.0215
+     "count": 1803,
+     "share": 0.0216
     },
     {
      "type": "Blocked Driveway",
-     "count": 1543,
-     "share": 0.0187
+     "count": 1548,
+     "share": 0.0185
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1305,
-     "share": 0.0158
+     "count": 1262,
+     "share": 0.0151
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1242,
-     "share": 0.015
+     "count": 1257,
+     "share": 0.0151
     }
    ],
    "distinctive": [
     {
      "type": "Vendor Enforcement",
-     "count": 1823,
-     "x_citywide": 3.67
+     "count": 1852,
+     "x_citywide": 3.66
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1242,
-     "x_citywide": 3.13
+     "count": 1257,
+     "x_citywide": 3.12
     },
     {
      "type": "Illegal Parking",
-     "count": 30772,
+     "count": 31235,
      "x_citywide": 2.35
     }
    ]
@@ -1146,74 +1146,74 @@
    "id": "Brooklyn CD3",
    "name": "Bed-Stuy",
    "borough": "Brooklyn",
-   "total": 79334,
+   "total": 79597,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 8151,
-     "share": 0.1027
+     "count": 8201,
+     "share": 0.103
     },
     {
      "type": "Illegal Parking",
-     "count": 7816,
+     "count": 7839,
      "share": 0.0985
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 7587,
-     "share": 0.0956
+     "count": 7271,
+     "share": 0.0913
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3878,
-     "share": 0.0489
+     "count": 3802,
+     "share": 0.0478
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3582,
-     "share": 0.0452
+     "count": 3642,
+     "share": 0.0458
     },
     {
      "type": "Dirty Condition",
-     "count": 2368,
-     "share": 0.0298
+     "count": 2377,
+     "share": 0.0299
     },
     {
      "type": "PLUMBING",
-     "count": 2285,
-     "share": 0.0288
+     "count": 2221,
+     "share": 0.0279
     },
     {
      "type": "Blocked Driveway",
-     "count": 2144,
-     "share": 0.027
+     "count": 2182,
+     "share": 0.0274
     },
     {
      "type": "Street Condition",
-     "count": 1957,
-     "share": 0.0247
+     "count": 1979,
+     "share": 0.0249
     },
     {
      "type": "Noise - Commercial",
-     "count": 1816,
-     "share": 0.0229
+     "count": 1835,
+     "share": 0.0231
     }
    ],
    "distinctive": [
     {
      "type": "Rodent",
-     "count": 1444,
-     "x_citywide": 2.68
+     "count": 1458,
+     "x_citywide": 2.67
     },
     {
      "type": "Residential Disposal Complaint",
-     "count": 678,
+     "count": 683,
      "x_citywide": 2.51
     },
     {
      "type": "Street Sweeping Complaint",
-     "count": 381,
-     "x_citywide": 2.18
+     "count": 389,
+     "x_citywide": 2.2
     }
    ]
   },
@@ -1221,74 +1221,74 @@
    "id": "Brooklyn CD4",
    "name": "Bushwick",
    "borough": "Brooklyn",
-   "total": 58834,
+   "total": 58978,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 6704,
-     "share": 0.1139
+     "count": 6661,
+     "share": 0.1129
     },
     {
      "type": "Illegal Parking",
-     "count": 5803,
-     "share": 0.0986
+     "count": 5830,
+     "share": 0.0989
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 4265,
-     "share": 0.0725
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 3659,
-     "share": 0.0622
+     "count": 4267,
+     "share": 0.0723
     },
     {
      "type": "Blocked Driveway",
-     "count": 3465,
-     "share": 0.0589
+     "count": 3505,
+     "share": 0.0594
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 3495,
+     "share": 0.0593
     },
     {
      "type": "Noise - Commercial",
-     "count": 2707,
-     "share": 0.046
+     "count": 2697,
+     "share": 0.0457
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2361,
-     "share": 0.0401
+     "count": 2316,
+     "share": 0.0393
     },
     {
      "type": "Dirty Condition",
-     "count": 1821,
-     "share": 0.031
+     "count": 1832,
+     "share": 0.0311
     },
     {
      "type": "Water System",
-     "count": 1375,
-     "share": 0.0234
+     "count": 1363,
+     "share": 0.0231
     },
     {
      "type": "Noise",
-     "count": 1337,
-     "share": 0.0227
+     "count": 1350,
+     "share": 0.0229
     }
    ],
    "distinctive": [
     {
      "type": "Smoking or Vaping",
-     "count": 440,
-     "x_citywide": 3.65
+     "count": 451,
+     "x_citywide": 3.73
     },
     {
      "type": "Noise - Commercial",
-     "count": 2707,
-     "x_citywide": 2.99
+     "count": 2697,
+     "x_citywide": 2.96
     },
     {
      "type": "Graffiti",
-     "count": 707,
-     "x_citywide": 2.84
+     "count": 704,
+     "x_citywide": 2.85
     }
    ]
   },
@@ -1296,74 +1296,74 @@
    "id": "Brooklyn CD5",
    "name": "East New York & Cypress Hills",
    "borough": "Brooklyn",
-   "total": 99393,
+   "total": 99985,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 18919,
-     "share": 0.1903
+     "count": 18985,
+     "share": 0.1899
     },
     {
      "type": "Noise - Residential",
-     "count": 9622,
-     "share": 0.0968
+     "count": 9641,
+     "share": 0.0964
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 8342,
-     "share": 0.0839
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 8153,
-     "share": 0.082
+     "count": 8714,
+     "share": 0.0872
     },
     {
      "type": "Blocked Driveway",
-     "count": 8134,
-     "share": 0.0818
+     "count": 8135,
+     "share": 0.0814
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 7834,
+     "share": 0.0784
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3819,
-     "share": 0.0384
+     "count": 3680,
+     "share": 0.0368
     },
     {
      "type": "PLUMBING",
-     "count": 2319,
-     "share": 0.0233
+     "count": 2239,
+     "share": 0.0224
     },
     {
      "type": "Street Condition",
-     "count": 2193,
-     "share": 0.0221
+     "count": 2198,
+     "share": 0.022
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2094,
+     "count": 2105,
      "share": 0.0211
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1805,
-     "share": 0.0182
+     "count": 1787,
+     "share": 0.0179
     }
    ],
    "distinctive": [
     {
      "type": "Abandoned Vehicle",
-     "count": 8342,
-     "x_citywide": 4.54
+     "count": 8714,
+     "x_citywide": 4.67
     },
     {
      "type": "Illegal Posting",
-     "count": 444,
-     "x_citywide": 3.19
+     "count": 437,
+     "x_citywide": 3.1
     },
     {
      "type": "Cannabis Retailer",
-     "count": 282,
-     "x_citywide": 2.49
+     "count": 296,
+     "x_citywide": 2.57
     }
    ]
   },
@@ -1371,74 +1371,74 @@
    "id": "Brooklyn CD6",
    "name": "Park Slope, Carroll Gardens & Red Hook",
    "borough": "Brooklyn",
-   "total": 61064,
+   "total": 61597,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 18469,
-     "share": 0.3025
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 2742,
-     "share": 0.0449
+     "count": 18789,
+     "share": 0.305
     },
     {
      "type": "Noise - Residential",
-     "count": 2682,
-     "share": 0.0439
+     "count": 2721,
+     "share": 0.0442
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 2632,
+     "share": 0.0427
     },
     {
      "type": "Noise",
-     "count": 2363,
-     "share": 0.0387
+     "count": 2388,
+     "share": 0.0388
     },
     {
      "type": "Street Condition",
-     "count": 1861,
+     "count": 1876,
      "share": 0.0305
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1622,
-     "share": 0.0266
+     "count": 1644,
+     "share": 0.0267
     },
     {
      "type": "Blocked Driveway",
-     "count": 1550,
+     "count": 1565,
      "share": 0.0254
     },
     {
      "type": "Snow or Ice",
      "count": 1452,
-     "share": 0.0238
+     "share": 0.0236
     },
     {
      "type": "Damaged Tree",
-     "count": 1395,
+     "count": 1403,
      "share": 0.0228
     },
     {
      "type": "Dirty Condition",
-     "count": 1276,
+     "count": 1286,
      "share": 0.0209
     }
    ],
    "distinctive": [
     {
      "type": "Curb Condition",
-     "count": 499,
+     "count": 506,
      "x_citywide": 3.71
     },
     {
      "type": "Lead",
-     "count": 592,
-     "x_citywide": 2.73
+     "count": 584,
+     "x_citywide": 2.66
     },
     {
      "type": "For Hire Vehicle Complaint",
      "count": 734,
-     "x_citywide": 2.51
+     "x_citywide": 2.47
     }
    ]
   },
@@ -1446,73 +1446,73 @@
    "id": "Brooklyn CD7",
    "name": "Sunset Park & Windsor Terrace",
    "borough": "Brooklyn",
-   "total": 47830,
+   "total": 47888,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 9349,
-     "share": 0.1955
+     "count": 9390,
+     "share": 0.1961
     },
     {
      "type": "Blocked Driveway",
-     "count": 2600,
-     "share": 0.0544
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 2550,
-     "share": 0.0533
+     "count": 2597,
+     "share": 0.0542
     },
     {
      "type": "Noise - Residential",
-     "count": 2477,
+     "count": 2480,
      "share": 0.0518
     },
     {
+     "type": "HEAT/HOT WATER",
+     "count": 2394,
+     "share": 0.05
+    },
+    {
      "type": "Noise - Street/Sidewalk",
-     "count": 1817,
-     "share": 0.038
+     "count": 1827,
+     "share": 0.0382
     },
     {
      "type": "Street Condition",
-     "count": 1757,
-     "share": 0.0367
-    },
-    {
-     "type": "UNSANITARY CONDITION",
-     "count": 1144,
-     "share": 0.0239
+     "count": 1780,
+     "share": 0.0372
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 1114,
+     "count": 1126,
+     "share": 0.0235
+    },
+    {
+     "type": "UNSANITARY CONDITION",
+     "count": 1116,
      "share": 0.0233
     },
     {
      "type": "Dirty Condition",
-     "count": 1099,
-     "share": 0.023
+     "count": 1112,
+     "share": 0.0232
     },
     {
      "type": "Noise - Commercial",
-     "count": 1076,
-     "share": 0.0225
+     "count": 1095,
+     "share": 0.0229
     }
    ],
    "distinctive": [
     {
      "type": "Graffiti",
-     "count": 560,
-     "x_citywide": 2.77
+     "count": 530,
+     "x_citywide": 2.65
     },
     {
      "type": "Maintenance or Facility",
-     "count": 705,
+     "count": 710,
      "x_citywide": 2.0
     },
     {
      "type": "Dead/Dying Tree",
-     "count": 264,
+     "count": 266,
      "x_citywide": 1.9
     }
    ]
@@ -1521,74 +1521,74 @@
    "id": "Brooklyn CD8",
    "name": "Crown Heights North & Prospect Heights",
    "borough": "Brooklyn",
-   "total": 63321,
+   "total": 63519,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 8363,
-     "share": 0.1321
+     "count": 8452,
+     "share": 0.1331
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 7578,
-     "share": 0.1197
+     "count": 7080,
+     "share": 0.1115
     },
     {
      "type": "Noise - Residential",
-     "count": 5375,
-     "share": 0.0849
+     "count": 5386,
+     "share": 0.0848
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3206,
-     "share": 0.0506
+     "count": 3142,
+     "share": 0.0495
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3033,
-     "share": 0.0479
+     "count": 3058,
+     "share": 0.0481
     },
     {
      "type": "PLUMBING",
-     "count": 2027,
-     "share": 0.032
+     "count": 1994,
+     "share": 0.0314
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1756,
-     "share": 0.0277
+     "count": 1731,
+     "share": 0.0273
     },
     {
      "type": "Blocked Driveway",
-     "count": 1608,
-     "share": 0.0254
-    },
-    {
-     "type": "Noise - Helicopter",
-     "count": 1579,
-     "share": 0.0249
+     "count": 1620,
+     "share": 0.0255
     },
     {
      "type": "Noise - Commercial",
-     "count": 1569,
-     "share": 0.0248
+     "count": 1601,
+     "share": 0.0252
+    },
+    {
+     "type": "Noise - Helicopter",
+     "count": 1511,
+     "share": 0.0238
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Helicopter",
-     "count": 1579,
-     "x_citywide": 10.15
+     "count": 1511,
+     "x_citywide": 9.93
     },
     {
      "type": "WATER LEAK",
-     "count": 1542,
-     "x_citywide": 1.95
+     "count": 1506,
+     "x_citywide": 1.96
     },
     {
      "type": "Rodent",
-     "count": 821,
-     "x_citywide": 1.91
+     "count": 841,
+     "x_citywide": 1.93
     }
    ]
   },
@@ -1596,74 +1596,74 @@
    "id": "Brooklyn CD9",
    "name": "Crown Heights South & Prospect Lefferts",
    "borough": "Brooklyn",
-   "total": 59110,
+   "total": 59035,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 7483,
-     "share": 0.1266
+     "count": 7122,
+     "share": 0.1206
     },
     {
      "type": "Illegal Parking",
-     "count": 7097,
-     "share": 0.1201
+     "count": 7117,
+     "share": 0.1206
     },
     {
      "type": "Noise - Residential",
-     "count": 6779,
-     "share": 0.1147
+     "count": 6763,
+     "share": 0.1146
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3344,
-     "share": 0.0566
+     "count": 3233,
+     "share": 0.0548
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2829,
+     "count": 2827,
      "share": 0.0479
     },
     {
      "type": "PLUMBING",
-     "count": 2182,
-     "share": 0.0369
+     "count": 2103,
+     "share": 0.0356
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2087,
-     "share": 0.0353
+     "count": 2010,
+     "share": 0.034
     },
     {
      "type": "Blocked Driveway",
-     "count": 1958,
+     "count": 1953,
      "share": 0.0331
     },
     {
      "type": "WATER LEAK",
-     "count": 1565,
-     "share": 0.0265
+     "count": 1515,
+     "share": 0.0257
     },
     {
      "type": "Dirty Condition",
-     "count": 1379,
-     "share": 0.0233
+     "count": 1369,
+     "share": 0.0232
     }
    ],
    "distinctive": [
     {
      "type": "FLOORING/STAIRS",
-     "count": 1054,
-     "x_citywide": 2.29
+     "count": 1007,
+     "x_citywide": 2.26
     },
     {
      "type": "WATER LEAK",
-     "count": 1565,
+     "count": 1515,
      "x_citywide": 2.12
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2087,
-     "x_citywide": 2.04
+     "count": 2010,
+     "x_citywide": 2.02
     }
    ]
   },
@@ -1671,74 +1671,74 @@
    "id": "Brooklyn CD10",
    "name": "Bay Ridge & Dyker Heights",
    "borough": "Brooklyn",
-   "total": 56164,
+   "total": 56534,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 18544,
-     "share": 0.3302
+     "count": 18706,
+     "share": 0.3309
     },
     {
      "type": "Blocked Driveway",
-     "count": 4136,
-     "share": 0.0736
+     "count": 4144,
+     "share": 0.0733
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3755,
-     "share": 0.0669
+     "count": 3627,
+     "share": 0.0642
     },
     {
      "type": "Noise - Residential",
-     "count": 2677,
+     "count": 2698,
      "share": 0.0477
     },
     {
      "type": "Street Condition",
-     "count": 1554,
-     "share": 0.0277
+     "count": 1561,
+     "share": 0.0276
     },
     {
      "type": "Snow or Ice",
      "count": 1235,
-     "share": 0.022
+     "share": 0.0218
     },
     {
      "type": "Damaged Tree",
-     "count": 1175,
-     "share": 0.0209
+     "count": 1193,
+     "share": 0.0211
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1075,
-     "share": 0.0191
+     "count": 1047,
+     "share": 0.0185
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 906,
-     "share": 0.0161
+     "count": 918,
+     "share": 0.0162
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 844,
-     "share": 0.015
+     "count": 860,
+     "share": 0.0152
     }
    ],
    "distinctive": [
     {
      "type": "Dead/Dying Tree",
-     "count": 409,
-     "x_citywide": 2.51
+     "count": 408,
+     "x_citywide": 2.47
     },
     {
      "type": "Illegal Tree Damage",
-     "count": 233,
-     "x_citywide": 2.31
+     "count": 237,
+     "x_citywide": 2.32
     },
     {
      "type": "Illegal Parking",
-     "count": 18544,
-     "x_citywide": 2.09
+     "count": 18706,
+     "x_citywide": 2.08
     }
    ]
   },
@@ -1746,74 +1746,74 @@
    "id": "Brooklyn CD11",
    "name": "Bensonhurst & Bath Beach",
    "borough": "Brooklyn",
-   "total": 83808,
+   "total": 84604,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 27414,
-     "share": 0.3271
+     "count": 27751,
+     "share": 0.328
     },
     {
      "type": "Noise - Residential",
-     "count": 14031,
-     "share": 0.1674
+     "count": 14294,
+     "share": 0.169
     },
     {
      "type": "Blocked Driveway",
-     "count": 8223,
+     "count": 8296,
      "share": 0.0981
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3774,
-     "share": 0.045
+     "count": 3631,
+     "share": 0.0429
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1624,
-     "share": 0.0194
+     "count": 1568,
+     "share": 0.0185
     },
     {
      "type": "Street Condition",
-     "count": 1474,
-     "share": 0.0176
+     "count": 1466,
+     "share": 0.0173
     },
     {
      "type": "Damaged Tree",
-     "count": 1422,
+     "count": 1435,
      "share": 0.017
     },
     {
      "type": "Snow or Ice",
      "count": 1182,
-     "share": 0.0141
-    },
-    {
-     "type": "Traffic Signal Condition",
-     "count": 1175,
      "share": 0.014
     },
     {
+     "type": "Traffic Signal Condition",
+     "count": 1166,
+     "share": 0.0138
+    },
+    {
      "type": "General Construction/Plumbing",
-     "count": 1081,
-     "share": 0.0129
+     "count": 1111,
+     "share": 0.0131
     }
    ],
    "distinctive": [
     {
      "type": "Real Time Enforcement",
-     "count": 351,
-     "x_citywide": 2.6
+     "count": 352,
+     "x_citywide": 2.57
     },
     {
      "type": "Illegal Parking",
-     "count": 27414,
-     "x_citywide": 2.07
+     "count": 27751,
+     "x_citywide": 2.06
     },
     {
      "type": "Blocked Driveway",
-     "count": 8223,
-     "x_citywide": 1.99
+     "count": 8296,
+     "x_citywide": 1.98
     }
    ]
   },
@@ -1821,73 +1821,73 @@
    "id": "Brooklyn CD12",
    "name": "Borough Park & Kensington",
    "borough": "Brooklyn",
-   "total": 60625,
+   "total": 60595,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 14708,
-     "share": 0.2426
+     "count": 14696,
+     "share": 0.2425
     },
     {
      "type": "Blocked Driveway",
-     "count": 4335,
-     "share": 0.0715
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 3472,
-     "share": 0.0573
+     "count": 4339,
+     "share": 0.0716
     },
     {
      "type": "Noise - Residential",
-     "count": 3298,
-     "share": 0.0544
+     "count": 3306,
+     "share": 0.0546
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 3286,
+     "share": 0.0542
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2339,
-     "share": 0.0386
+     "count": 2366,
+     "share": 0.039
     },
     {
      "type": "Street Condition",
-     "count": 2176,
-     "share": 0.0359
+     "count": 2183,
+     "share": 0.036
     },
     {
      "type": "General Construction/Plumbing",
-     "count": 1880,
-     "share": 0.031
+     "count": 1895,
+     "share": 0.0313
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1417,
-     "share": 0.0234
+     "count": 1365,
+     "share": 0.0225
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 1270,
+     "count": 1269,
      "share": 0.0209
     },
     {
-     "type": "Abandoned Vehicle",
-     "count": 1257,
+     "type": "Snow or Ice",
+     "count": 1252,
      "share": 0.0207
     }
    ],
    "distinctive": [
     {
      "type": "Real Time Enforcement",
-     "count": 518,
-     "x_citywide": 5.31
+     "count": 525,
+     "x_citywide": 5.35
     },
     {
      "type": "Illegal Posting",
-     "count": 271,
-     "x_citywide": 3.19
+     "count": 280,
+     "x_citywide": 3.28
     },
     {
      "type": "General Construction/Plumbing",
-     "count": 1880,
+     "count": 1895,
      "x_citywide": 2.97
     }
    ]
@@ -1896,74 +1896,74 @@
    "id": "Brooklyn CD13",
    "name": "Coney Island & Brighton Beach",
    "borough": "Brooklyn",
-   "total": 36170,
+   "total": 36321,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 8929,
-     "share": 0.2469
+     "count": 8946,
+     "share": 0.2463
     },
     {
      "type": "Noise - Residential",
-     "count": 4240,
-     "share": 0.1172
+     "count": 4288,
+     "share": 0.1181
     },
     {
      "type": "Blocked Driveway",
-     "count": 2904,
-     "share": 0.0803
+     "count": 2873,
+     "share": 0.0791
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2140,
-     "share": 0.0592
+     "count": 2075,
+     "share": 0.0571
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1243,
+     "count": 1251,
      "share": 0.0344
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1124,
-     "share": 0.0311
+     "count": 1095,
+     "share": 0.0301
     },
     {
      "type": "Street Condition",
-     "count": 750,
+     "count": 753,
      "share": 0.0207
     },
     {
      "type": "Dirty Condition",
-     "count": 619,
+     "count": 622,
      "share": 0.0171
     },
     {
      "type": "PLUMBING",
-     "count": 593,
-     "share": 0.0164
+     "count": 577,
+     "share": 0.0159
     },
     {
      "type": "Snow or Ice",
      "count": 535,
-     "share": 0.0148
+     "share": 0.0147
     }
    ],
    "distinctive": [
     {
      "type": "Consumer Complaint",
-     "count": 484,
-     "x_citywide": 2.46
+     "count": 487,
+     "x_citywide": 2.44
     },
     {
      "type": "Maintenance or Facility",
-     "count": 506,
-     "x_citywide": 1.9
+     "count": 505,
+     "x_citywide": 1.87
     },
     {
      "type": "Blocked Driveway",
-     "count": 2904,
-     "x_citywide": 1.62
+     "count": 2873,
+     "x_citywide": 1.6
     }
    ]
   },
@@ -1971,74 +1971,74 @@
    "id": "Brooklyn CD14",
    "name": "Flatbush & Midwood",
    "borough": "Brooklyn",
-   "total": 86056,
+   "total": 86250,
    "top": [
     {
-     "type": "HEAT/HOT WATER",
-     "count": 12283,
-     "share": 0.1427
+     "type": "Illegal Parking",
+     "count": 11849,
+     "share": 0.1374
     },
     {
-     "type": "Illegal Parking",
-     "count": 11841,
-     "share": 0.1376
+     "type": "HEAT/HOT WATER",
+     "count": 11615,
+     "share": 0.1347
     },
     {
      "type": "Noise - Residential",
-     "count": 9538,
-     "share": 0.1108
+     "count": 9787,
+     "share": 0.1135
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 4703,
-     "share": 0.0547
+     "count": 4574,
+     "share": 0.053
     },
     {
      "type": "Blocked Driveway",
-     "count": 4316,
-     "share": 0.0502
+     "count": 4308,
+     "share": 0.0499
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2822,
-     "share": 0.0328
+     "count": 2756,
+     "share": 0.032
     },
     {
      "type": "PLUMBING",
-     "count": 2614,
-     "share": 0.0304
+     "count": 2541,
+     "share": 0.0295
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2493,
+     "count": 2503,
      "share": 0.029
     },
     {
      "type": "WATER LEAK",
-     "count": 1886,
-     "share": 0.0219
+     "count": 1846,
+     "share": 0.0214
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1786,
-     "share": 0.0208
+     "count": 1726,
+     "share": 0.02
     }
    ],
    "distinctive": [
     {
      "type": "PAINT/PLASTER",
-     "count": 2822,
-     "x_citywide": 1.89
-    },
-    {
-     "type": "Real Time Enforcement",
-     "count": 255,
-     "x_citywide": 1.84
+     "count": 2756,
+     "x_citywide": 1.9
     },
     {
      "type": "FLOORING/STAIRS",
-     "count": 1222,
-     "x_citywide": 1.82
+     "count": 1193,
+     "x_citywide": 1.83
+    },
+    {
+     "type": "Real Time Enforcement",
+     "count": 251,
+     "x_citywide": 1.8
     }
    ]
   },
@@ -2046,74 +2046,74 @@
    "id": "Brooklyn CD15",
    "name": "Sheepshead Bay & Gravesend",
    "borough": "Brooklyn",
-   "total": 68690,
+   "total": 69004,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 17130,
-     "share": 0.2494
+     "count": 17266,
+     "share": 0.2502
     },
     {
      "type": "Blocked Driveway",
-     "count": 6617,
-     "share": 0.0963
+     "count": 6625,
+     "share": 0.096
     },
     {
      "type": "Noise - Residential",
-     "count": 5581,
+     "count": 5602,
      "share": 0.0812
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3714,
-     "share": 0.0541
+     "count": 3532,
+     "share": 0.0512
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2517,
-     "share": 0.0366
+     "count": 2532,
+     "share": 0.0367
     },
     {
      "type": "Street Condition",
-     "count": 1816,
-     "share": 0.0264
+     "count": 1830,
+     "share": 0.0265
     },
     {
      "type": "General Construction/Plumbing",
-     "count": 1684,
-     "share": 0.0245
+     "count": 1669,
+     "share": 0.0242
     },
     {
      "type": "Dirty Condition",
-     "count": 1631,
-     "share": 0.0237
+     "count": 1625,
+     "share": 0.0235
     },
     {
      "type": "Snow or Ice",
      "count": 1614,
-     "share": 0.0235
+     "share": 0.0234
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1240,
-     "share": 0.0181
+     "count": 1203,
+     "share": 0.0174
     }
    ],
    "distinctive": [
     {
      "type": "General Construction/Plumbing",
-     "count": 1684,
-     "x_citywide": 2.34
+     "count": 1669,
+     "x_citywide": 2.3
     },
     {
      "type": "Sidewalk Condition",
-     "count": 979,
-     "x_citywide": 2.11
+     "count": 978,
+     "x_citywide": 2.09
     },
     {
      "type": "Sewer Maintenance",
-     "count": 606,
-     "x_citywide": 2.09
+     "count": 624,
+     "x_citywide": 2.07
     }
    ]
   },
@@ -2121,74 +2121,74 @@
    "id": "Brooklyn CD16",
    "name": "Brownsville & Ocean Hill",
    "borough": "Brooklyn",
-   "total": 41422,
+   "total": 41468,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 5793,
-     "share": 0.1399
+     "count": 5782,
+     "share": 0.1394
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3846,
-     "share": 0.0928
+     "count": 3636,
+     "share": 0.0877
     },
     {
      "type": "Illegal Parking",
-     "count": 3248,
-     "share": 0.0784
+     "count": 3284,
+     "share": 0.0792
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2567,
-     "share": 0.062
+     "count": 2505,
+     "share": 0.0604
     },
     {
      "type": "Blocked Driveway",
-     "count": 1880,
+     "count": 1883,
      "share": 0.0454
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1793,
-     "share": 0.0433
+     "count": 1804,
+     "share": 0.0435
     },
     {
      "type": "PLUMBING",
-     "count": 1618,
-     "share": 0.0391
+     "count": 1584,
+     "share": 0.0382
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1193,
-     "share": 0.0288
+     "count": 1165,
+     "share": 0.0281
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1157,
-     "share": 0.0279
+     "count": 1124,
+     "share": 0.0271
     },
     {
      "type": "WATER LEAK",
-     "count": 1040,
-     "share": 0.0251
+     "count": 1020,
+     "share": 0.0246
     }
    ],
    "distinctive": [
     {
      "type": "Animal-Abuse",
      "count": 326,
-     "x_citywide": 2.64
-    },
-    {
-     "type": "Non-Emergency Police Matter",
-     "count": 599,
-     "x_citywide": 2.42
+     "x_citywide": 2.62
     },
     {
      "type": "APPLIANCE",
-     "count": 655,
-     "x_citywide": 2.38
+     "count": 638,
+     "x_citywide": 2.39
+    },
+    {
+     "type": "Non-Emergency Police Matter",
+     "count": 580,
+     "x_citywide": 2.35
     }
    ]
   },
@@ -2196,73 +2196,73 @@
    "id": "Brooklyn CD17",
    "name": "East Flatbush",
    "borough": "Brooklyn",
-   "total": 77226,
+   "total": 77607,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 9441,
-     "share": 0.1223
+     "count": 8952,
+     "share": 0.1154
     },
     {
      "type": "Noise - Residential",
-     "count": 8311,
-     "share": 0.1076
+     "count": 8388,
+     "share": 0.1081
     },
     {
      "type": "Illegal Parking",
-     "count": 7130,
-     "share": 0.0923
+     "count": 7230,
+     "share": 0.0932
     },
     {
      "type": "Blocked Driveway",
-     "count": 5656,
-     "share": 0.0732
+     "count": 5690,
+     "share": 0.0733
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 5006,
-     "share": 0.0648
+     "count": 4864,
+     "share": 0.0627
     },
     {
      "type": "PLUMBING",
-     "count": 3010,
-     "share": 0.039
-    },
-    {
-     "type": "PAINT/PLASTER",
-     "count": 2687,
-     "share": 0.0348
+     "count": 2941,
+     "share": 0.0379
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2632,
+     "count": 2650,
      "share": 0.0341
     },
     {
+     "type": "PAINT/PLASTER",
+     "count": 2609,
+     "share": 0.0336
+    },
+    {
      "type": "DOOR/WINDOW",
-     "count": 2064,
-     "share": 0.0267
+     "count": 2010,
+     "share": 0.0259
     },
     {
      "type": "WATER LEAK",
-     "count": 2031,
-     "share": 0.0263
+     "count": 1978,
+     "share": 0.0255
     }
    ],
    "distinctive": [
     {
      "type": "APPLIANCE",
-     "count": 1096,
+     "count": 1069,
      "x_citywide": 2.14
     },
     {
      "type": "WATER LEAK",
-     "count": 2031,
-     "x_citywide": 2.11
+     "count": 1978,
+     "x_citywide": 2.1
     },
     {
      "type": "ELECTRIC",
-     "count": 1468,
+     "count": 1436,
      "x_citywide": 2.1
     }
    ]
@@ -2271,74 +2271,74 @@
    "id": "Brooklyn CD18",
    "name": "Canarsie & Flatlands",
    "borough": "Brooklyn",
-   "total": 60938,
+   "total": 61084,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 10488,
-     "share": 0.1721
+     "count": 10526,
+     "share": 0.1723
     },
     {
      "type": "Blocked Driveway",
-     "count": 6310,
-     "share": 0.1035
+     "count": 6292,
+     "share": 0.103
     },
     {
      "type": "Noise - Residential",
-     "count": 4809,
+     "count": 4821,
      "share": 0.0789
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2884,
-     "share": 0.0473
+     "count": 2943,
+     "share": 0.0482
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2520,
-     "share": 0.0414
+     "count": 2414,
+     "share": 0.0395
     },
     {
      "type": "Street Condition",
-     "count": 1943,
+     "count": 1947,
      "share": 0.0319
     },
     {
      "type": "Water System",
-     "count": 1596,
-     "share": 0.0262
+     "count": 1560,
+     "share": 0.0255
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1484,
-     "share": 0.0244
+     "count": 1471,
+     "share": 0.0241
     },
     {
      "type": "Damaged Tree",
-     "count": 1442,
-     "share": 0.0237
+     "count": 1443,
+     "share": 0.0236
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1430,
-     "share": 0.0235
+     "count": 1381,
+     "share": 0.0226
     }
    ],
    "distinctive": [
     {
      "type": "Overgrown Tree/Branches",
-     "count": 1124,
+     "count": 1133,
      "x_citywide": 3.07
     },
     {
      "type": "Root/Sewer/Sidewalk Condition",
-     "count": 465,
-     "x_citywide": 2.97
+     "count": 475,
+     "x_citywide": 3.01
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1484,
-     "x_citywide": 2.74
+     "count": 1471,
+     "x_citywide": 2.73
     }
    ]
   },
@@ -2346,74 +2346,74 @@
    "id": "Manhattan CD1",
    "name": "Financial District & Tribeca",
    "borough": "Manhattan",
-   "total": 36141,
+   "total": 36318,
    "top": [
     {
      "type": "Vendor Enforcement",
-     "count": 7256,
-     "share": 0.2008
+     "count": 7250,
+     "share": 0.1996
     },
     {
      "type": "Illegal Parking",
-     "count": 5742,
-     "share": 0.1589
+     "count": 5760,
+     "share": 0.1586
     },
     {
      "type": "Noise",
-     "count": 1811,
-     "share": 0.0501
+     "count": 1830,
+     "share": 0.0504
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1625,
-     "share": 0.045
+     "count": 1654,
+     "share": 0.0455
     },
     {
      "type": "Noise - Residential",
-     "count": 1550,
-     "share": 0.0429
+     "count": 1584,
+     "share": 0.0436
     },
     {
      "type": "Street Condition",
-     "count": 1443,
-     "share": 0.0399
+     "count": 1457,
+     "share": 0.0401
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1405,
+     "count": 1412,
      "share": 0.0389
     },
     {
      "type": "Encampment",
-     "count": 1018,
-     "share": 0.0282
+     "count": 1000,
+     "share": 0.0275
     },
     {
      "type": "Noise - Commercial",
-     "count": 988,
+     "count": 990,
      "share": 0.0273
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 870,
-     "share": 0.0241
+     "count": 865,
+     "share": 0.0238
     }
    ],
    "distinctive": [
     {
      "type": "Vendor Enforcement",
-     "count": 7256,
-     "x_citywide": 33.46
+     "count": 7250,
+     "x_citywide": 32.92
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1625,
+     "count": 1654,
      "x_citywide": 5.05
     },
     {
      "type": "Lost Property",
-     "count": 293,
-     "x_citywide": 4.72
+     "count": 299,
+     "x_citywide": 4.8
     }
    ]
   },
@@ -2421,74 +2421,74 @@
    "id": "Manhattan CD2",
    "name": "Greenwich Village & SoHo",
    "borough": "Manhattan",
-   "total": 47841,
+   "total": 48312,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 5163,
-     "share": 0.1079
-    },
-    {
-     "type": "Noise - Commercial",
-     "count": 2796,
-     "share": 0.0584
+     "count": 5221,
+     "share": 0.1081
     },
     {
      "type": "Encampment",
-     "count": 2791,
+     "count": 2890,
+     "share": 0.0598
+    },
+    {
+     "type": "Noise - Commercial",
+     "count": 2817,
      "share": 0.0583
     },
     {
      "type": "Noise - Residential",
-     "count": 2645,
-     "share": 0.0553
+     "count": 2692,
+     "share": 0.0557
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2583,
-     "share": 0.054
+     "count": 2642,
+     "share": 0.0547
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2552,
-     "share": 0.0533
+     "count": 2444,
+     "share": 0.0506
     },
     {
      "type": "Noise",
-     "count": 1758,
-     "share": 0.0367
+     "count": 1766,
+     "share": 0.0366
     },
     {
      "type": "Street Condition",
-     "count": 1682,
-     "share": 0.0352
+     "count": 1697,
+     "share": 0.0351
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1403,
-     "share": 0.0293
+     "count": 1404,
+     "share": 0.0291
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1278,
-     "share": 0.0267
+     "count": 1294,
+     "share": 0.0268
     }
    ],
    "distinctive": [
     {
      "type": "Outdoor Dining",
-     "count": 673,
-     "x_citywide": 17.37
+     "count": 655,
+     "x_citywide": 16.95
     },
     {
      "type": "Lost Property",
-     "count": 713,
-     "x_citywide": 8.68
+     "count": 704,
+     "x_citywide": 8.5
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1403,
-     "x_citywide": 6.12
+     "count": 1404,
+     "x_citywide": 6.03
     }
    ]
   },
@@ -2496,74 +2496,74 @@
    "id": "Manhattan CD3",
    "name": "Lower East Side & Chinatown",
    "borough": "Manhattan",
-   "total": 75290,
+   "total": 76005,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 8781,
-     "share": 0.1166
+     "count": 8787,
+     "share": 0.1156
     },
     {
      "type": "Illegal Parking",
-     "count": 6201,
-     "share": 0.0824
+     "count": 6292,
+     "share": 0.0828
     },
     {
      "type": "Traffic",
-     "count": 5771,
-     "share": 0.0767
+     "count": 6172,
+     "share": 0.0812
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 5207,
-     "share": 0.0692
+     "count": 4923,
+     "share": 0.0648
     },
     {
      "type": "Noise - Commercial",
-     "count": 4699,
+     "count": 4739,
      "share": 0.0624
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 4206,
-     "share": 0.0559
+     "count": 4278,
+     "share": 0.0563
     },
     {
      "type": "Encampment",
-     "count": 3729,
-     "share": 0.0495
-    },
-    {
-     "type": "UNSANITARY CONDITION",
-     "count": 2077,
-     "share": 0.0276
-    },
-    {
-     "type": "Graffiti",
-     "count": 2020,
-     "share": 0.0268
+     "count": 3703,
+     "share": 0.0487
     },
     {
      "type": "Noise",
-     "count": 2005,
-     "share": 0.0266
+     "count": 2042,
+     "share": 0.0269
+    },
+    {
+     "type": "UNSANITARY CONDITION",
+     "count": 2035,
+     "share": 0.0268
+    },
+    {
+     "type": "Graffiti",
+     "count": 2002,
+     "share": 0.0263
     }
    ],
    "distinctive": [
     {
      "type": "Traffic",
-     "count": 5771,
-     "x_citywide": 23.01
+     "count": 6172,
+     "x_citywide": 23.69
     },
     {
      "type": "Outdoor Dining",
-     "count": 534,
-     "x_citywide": 8.76
+     "count": 537,
+     "x_citywide": 8.83
     },
     {
      "type": "Graffiti",
-     "count": 2020,
-     "x_citywide": 6.35
+     "count": 2002,
+     "x_citywide": 6.3
     }
    ]
   },
@@ -2571,74 +2571,74 @@
    "id": "Manhattan CD4",
    "name": "Chelsea & Hell's Kitchen",
    "borough": "Manhattan",
-   "total": 59211,
+   "total": 59561,
    "top": [
     {
      "type": "Encampment",
-     "count": 7189,
-     "share": 0.1214
+     "count": 7204,
+     "share": 0.121
     },
     {
      "type": "Illegal Parking",
-     "count": 5802,
-     "share": 0.098
+     "count": 5826,
+     "share": 0.0978
     },
     {
      "type": "Noise - Residential",
-     "count": 4687,
-     "share": 0.0792
+     "count": 4729,
+     "share": 0.0794
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3471,
-     "share": 0.0586
+     "count": 3312,
+     "share": 0.0556
     },
     {
      "type": "Noise",
-     "count": 2477,
-     "share": 0.0418
+     "count": 2507,
+     "share": 0.0421
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 2266,
-     "share": 0.0383
+     "count": 2285,
+     "share": 0.0384
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2142,
-     "share": 0.0362
+     "count": 2174,
+     "share": 0.0365
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1907,
-     "share": 0.0322
+     "count": 1866,
+     "share": 0.0313
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 1666,
-     "share": 0.0281
+     "count": 1681,
+     "share": 0.0282
     },
     {
      "type": "Street Condition",
-     "count": 1643,
-     "share": 0.0277
+     "count": 1660,
+     "share": 0.0279
     }
    ],
    "distinctive": [
     {
      "type": "Encampment",
-     "count": 7189,
-     "x_citywide": 10.12
+     "count": 7204,
+     "x_citywide": 10.02
+    },
+    {
+     "type": "Bike/Roller/Skate",
+     "count": 210,
+     "x_citywide": 6.62
     },
     {
      "type": "Lost Property",
      "count": 666,
-     "x_citywide": 6.55
-    },
-    {
-     "type": "Taxi Complaint",
-     "count": 959,
-     "x_citywide": 6.21
+     "x_citywide": 6.52
     }
    ]
   },
@@ -2646,74 +2646,74 @@
    "id": "Manhattan CD5",
    "name": "Midtown",
    "borough": "Manhattan",
-   "total": 61127,
+   "total": 61770,
    "top": [
     {
      "type": "Encampment",
-     "count": 8367,
-     "share": 0.1369
+     "count": 8474,
+     "share": 0.1372
     },
     {
      "type": "Illegal Parking",
-     "count": 6205,
-     "share": 0.1015
+     "count": 6260,
+     "share": 0.1013
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 5811,
-     "share": 0.0951
+     "count": 5870,
+     "share": 0.095
     },
     {
      "type": "Vendor Enforcement",
-     "count": 2711,
-     "share": 0.0444
+     "count": 2793,
+     "share": 0.0452
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2309,
-     "share": 0.0378
+     "count": 2369,
+     "share": 0.0384
     },
     {
      "type": "Air Quality",
-     "count": 2158,
-     "share": 0.0353
+     "count": 2221,
+     "share": 0.036
     },
     {
      "type": "Non-Emergency Police Matter",
-     "count": 2024,
-     "share": 0.0331
+     "count": 2006,
+     "share": 0.0325
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1970,
-     "share": 0.0322
+     "count": 1996,
+     "share": 0.0323
     },
     {
      "type": "Street Condition",
-     "count": 1952,
-     "share": 0.0319
+     "count": 1981,
+     "share": 0.0321
     },
     {
      "type": "Noise",
-     "count": 1881,
+     "count": 1902,
      "share": 0.0308
     }
    ],
    "distinctive": [
     {
      "type": "Mobile Food Vendor",
-     "count": 595,
-     "x_citywide": 14.31
+     "count": 603,
+     "x_citywide": 14.33
     },
     {
      "type": "Air Quality",
-     "count": 2158,
-     "x_citywide": 13.77
+     "count": 2221,
+     "x_citywide": 13.93
     },
     {
      "type": "Lost Property",
-     "count": 1393,
-     "x_citywide": 13.27
+     "count": 1379,
+     "x_citywide": 13.02
     }
    ]
   },
@@ -2721,74 +2721,74 @@
    "id": "Manhattan CD6",
    "name": "Murray Hill, Gramercy & Stuy Town",
    "borough": "Manhattan",
-   "total": 42461,
+   "total": 42901,
    "top": [
     {
      "type": "Noise - Residential",
-     "count": 4892,
-     "share": 0.1152
+     "count": 4898,
+     "share": 0.1142
     },
     {
      "type": "Encampment",
-     "count": 3490,
-     "share": 0.0822
+     "count": 3523,
+     "share": 0.0821
     },
     {
      "type": "Illegal Parking",
-     "count": 3055,
-     "share": 0.0719
+     "count": 3097,
+     "share": 0.0722
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2993,
-     "share": 0.0705
+     "count": 2845,
+     "share": 0.0663
     },
     {
      "type": "Noise",
-     "count": 2784,
-     "share": 0.0656
-    },
-    {
-     "type": "Street Condition",
-     "count": 1709,
-     "share": 0.0402
+     "count": 2812,
+     "share": 0.0655
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1696,
-     "share": 0.0399
+     "count": 1759,
+     "share": 0.041
+    },
+    {
+     "type": "Street Condition",
+     "count": 1707,
+     "share": 0.0398
     },
     {
      "type": "Noise - Helicopter",
-     "count": 1425,
-     "share": 0.0336
+     "count": 1448,
+     "share": 0.0338
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1337,
-     "share": 0.0315
+     "count": 1380,
+     "share": 0.0322
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1041,
-     "share": 0.0245
+     "count": 1022,
+     "share": 0.0238
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Helicopter",
-     "count": 1425,
-     "x_citywide": 13.66
+     "count": 1448,
+     "x_citywide": 14.09
     },
     {
      "type": "Encampment",
-     "count": 3490,
-     "x_citywide": 6.85
+     "count": 3523,
+     "x_citywide": 6.8
     },
     {
      "type": "For Hire Vehicle Complaint",
-     "count": 1337,
-     "x_citywide": 6.57
+     "count": 1380,
+     "x_citywide": 6.67
     }
    ]
   },
@@ -2796,74 +2796,74 @@
    "id": "Manhattan CD7",
    "name": "Upper West Side",
    "borough": "Manhattan",
-   "total": 66294,
+   "total": 66379,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 6992,
-     "share": 0.1055
+     "count": 7033,
+     "share": 0.106
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 5944,
-     "share": 0.0897
+     "count": 5635,
+     "share": 0.0849
     },
     {
      "type": "Noise - Residential",
-     "count": 4567,
-     "share": 0.0689
+     "count": 4581,
+     "share": 0.069
     },
     {
      "type": "Noise - Helicopter",
-     "count": 4550,
-     "share": 0.0686
+     "count": 4434,
+     "share": 0.0668
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2921,
-     "share": 0.0441
+     "count": 2998,
+     "share": 0.0452
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2586,
-     "share": 0.039
+     "count": 2537,
+     "share": 0.0382
     },
     {
      "type": "Noise",
-     "count": 2456,
-     "share": 0.037
+     "count": 2477,
+     "share": 0.0373
     },
     {
      "type": "Encampment",
-     "count": 2164,
-     "share": 0.0326
+     "count": 2187,
+     "share": 0.0329
     },
     {
      "type": "Street Condition",
-     "count": 2157,
+     "count": 2159,
      "share": 0.0325
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1945,
-     "share": 0.0293
+     "count": 1949,
+     "share": 0.0294
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Helicopter",
-     "count": 4550,
-     "x_citywide": 27.95
+     "count": 4434,
+     "x_citywide": 27.89
     },
     {
      "type": "Illegal Tree Damage",
      "count": 813,
-     "x_citywide": 6.83
+     "x_citywide": 6.79
     },
     {
      "type": "Lost Property",
-     "count": 427,
-     "x_citywide": 3.75
+     "count": 430,
+     "x_citywide": 3.78
     }
    ]
   },
@@ -2871,74 +2871,74 @@
    "id": "Manhattan CD8",
    "name": "Upper East Side",
    "borough": "Manhattan",
-   "total": 53583,
+   "total": 53983,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 7863,
-     "share": 0.1467
+     "count": 7937,
+     "share": 0.147
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3821,
-     "share": 0.0713
+     "count": 3641,
+     "share": 0.0674
     },
     {
      "type": "Noise - Residential",
-     "count": 3332,
-     "share": 0.0622
+     "count": 3374,
+     "share": 0.0625
     },
     {
      "type": "Noise",
-     "count": 2699,
-     "share": 0.0504
+     "count": 2739,
+     "share": 0.0507
     },
     {
      "type": "Street Condition",
-     "count": 2273,
-     "share": 0.0424
+     "count": 2274,
+     "share": 0.0421
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1816,
-     "share": 0.0339
-    },
-    {
-     "type": "Vendor Enforcement",
-     "count": 1345,
-     "share": 0.0251
+     "count": 1790,
+     "share": 0.0332
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1306,
-     "share": 0.0244
+     "count": 1343,
+     "share": 0.0249
     },
     {
-     "type": "Traffic Signal Condition",
-     "count": 1227,
-     "share": 0.0229
+     "type": "Vendor Enforcement",
+     "count": 1341,
+     "share": 0.0248
     },
     {
      "type": "Homeless Person Assistance",
-     "count": 1193,
-     "share": 0.0223
+     "count": 1229,
+     "share": 0.0228
+    },
+    {
+     "type": "Traffic Signal Condition",
+     "count": 1215,
+     "share": 0.0225
     }
    ],
    "distinctive": [
     {
      "type": "Outdoor Dining",
-     "count": 334,
-     "x_citywide": 7.69
+     "count": 339,
+     "x_citywide": 7.85
     },
     {
      "type": "Lost Property",
-     "count": 702,
-     "x_citywide": 7.63
+     "count": 695,
+     "x_citywide": 7.51
     },
     {
      "type": "Food Establishment",
-     "count": 886,
-     "x_citywide": 4.49
+     "count": 893,
+     "x_citywide": 4.46
     }
    ]
   },
@@ -2946,74 +2946,74 @@
    "id": "Manhattan CD9",
    "name": "Morningside & Hamilton Heights",
    "borough": "Manhattan",
-   "total": 60061,
+   "total": 60428,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 11333,
-     "share": 0.1887
+     "count": 10837,
+     "share": 0.1793
     },
     {
      "type": "Noise - Residential",
-     "count": 6164,
-     "share": 0.1026
+     "count": 6254,
+     "share": 0.1035
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 5629,
-     "share": 0.0937
+     "count": 5694,
+     "share": 0.0942
     },
     {
      "type": "Illegal Parking",
-     "count": 5335,
-     "share": 0.0888
+     "count": 5374,
+     "share": 0.0889
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3237,
-     "share": 0.0539
+     "count": 3147,
+     "share": 0.0521
     },
     {
      "type": "PLUMBING",
-     "count": 2434,
-     "share": 0.0405
+     "count": 2370,
+     "share": 0.0392
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2237,
-     "share": 0.0372
+     "count": 2175,
+     "share": 0.036
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1551,
-     "share": 0.0258
-    },
-    {
-     "type": "WATER LEAK",
-     "count": 1364,
-     "share": 0.0227
+     "count": 1495,
+     "share": 0.0247
     },
     {
      "type": "Noise - Commercial",
-     "count": 1357,
-     "share": 0.0226
+     "count": 1352,
+     "share": 0.0224
+    },
+    {
+     "type": "WATER LEAK",
+     "count": 1325,
+     "share": 0.0219
     }
    ],
    "distinctive": [
     {
+     "type": "Heat/Hot Water",
+     "count": 853,
+     "x_citywide": 2.37
+    },
+    {
      "type": "Illegal Fireworks",
      "count": 399,
-     "x_citywide": 2.34
+     "x_citywide": 2.33
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 11333,
+     "count": 10837,
      "x_citywide": 2.27
-    },
-    {
-     "type": "Heat/Hot Water",
-     "count": 396,
-     "x_citywide": 2.19
     }
    ]
   },
@@ -3021,73 +3021,73 @@
    "id": "Manhattan CD10",
    "name": "Central Harlem",
    "borough": "Manhattan",
-   "total": 85219,
+   "total": 85531,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 15938,
-     "share": 0.187
+     "count": 15098,
+     "share": 0.1765
     },
     {
      "type": "Noise - Residential",
-     "count": 10339,
-     "share": 0.1213
+     "count": 10401,
+     "share": 0.1216
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 6038,
+     "count": 6066,
      "share": 0.0709
     },
     {
-     "type": "UNSANITARY CONDITION",
-     "count": 5567,
-     "share": 0.0653
+     "type": "Illegal Parking",
+     "count": 5622,
+     "share": 0.0657
     },
     {
-     "type": "Illegal Parking",
-     "count": 5564,
-     "share": 0.0653
+     "type": "UNSANITARY CONDITION",
+     "count": 5407,
+     "share": 0.0632
     },
     {
      "type": "PLUMBING",
-     "count": 3414,
-     "share": 0.0401
+     "count": 3312,
+     "share": 0.0387
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 2650,
-     "share": 0.0311
+     "count": 2571,
+     "share": 0.0301
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2550,
-     "share": 0.0299
+     "count": 2468,
+     "share": 0.0289
     },
     {
      "type": "WATER LEAK",
-     "count": 2043,
-     "share": 0.024
+     "count": 1986,
+     "share": 0.0232
     },
     {
      "type": "Noise - Commercial",
      "count": 1900,
-     "share": 0.0223
+     "share": 0.0222
     }
    ],
    "distinctive": [
     {
      "type": "Heat/Hot Water",
-     "count": 631,
-     "x_citywide": 2.46
+     "count": 1207,
+     "x_citywide": 2.37
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 15938,
-     "x_citywide": 2.25
+     "count": 15098,
+     "x_citywide": 2.24
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2550,
+     "count": 2468,
      "x_citywide": 2.2
     }
    ]
@@ -3096,73 +3096,73 @@
    "id": "Manhattan CD11",
    "name": "East Harlem",
    "borough": "Manhattan",
-   "total": 56351,
+   "total": 56535,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 7774,
-     "share": 0.138
+     "count": 7438,
+     "share": 0.1316
     },
     {
      "type": "Noise - Residential",
-     "count": 6785,
-     "share": 0.1204
+     "count": 6762,
+     "share": 0.1196
     },
     {
      "type": "Illegal Parking",
-     "count": 4052,
-     "share": 0.0719
+     "count": 4119,
+     "share": 0.0729
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 4018,
-     "share": 0.0713
+     "count": 4065,
+     "share": 0.0719
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3481,
-     "share": 0.0618
+     "count": 3375,
+     "share": 0.0597
     },
     {
      "type": "PLUMBING",
-     "count": 2297,
-     "share": 0.0408
+     "count": 2242,
+     "share": 0.0397
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 1654,
-     "share": 0.0294
+     "count": 1616,
+     "share": 0.0286
     },
     {
      "type": "Noise",
-     "count": 1436,
-     "share": 0.0255
+     "count": 1464,
+     "share": 0.0259
     },
     {
      "type": "GENERAL",
-     "count": 1382,
-     "share": 0.0245
+     "count": 1361,
+     "share": 0.0241
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 1323,
-     "share": 0.0235
+     "count": 1278,
+     "share": 0.0226
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Park",
-     "count": 486,
-     "x_citywide": 4.19
+     "count": 473,
+     "x_citywide": 4.04
     },
     {
      "type": "GENERAL",
-     "count": 1382,
-     "x_citywide": 2.15
+     "count": 1361,
+     "x_citywide": 2.17
     },
     {
      "type": "ELECTRIC",
-     "count": 989,
+     "count": 965,
      "x_citywide": 1.94
     }
    ]
@@ -3171,74 +3171,74 @@
    "id": "Manhattan CD12",
    "name": "Washington Heights & Inwood",
    "borough": "Manhattan",
-   "total": 118711,
+   "total": 119349,
    "top": [
     {
      "type": "HEAT/HOT WATER",
-     "count": 19153,
-     "share": 0.1613
+     "count": 18160,
+     "share": 0.1522
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 17500,
-     "share": 0.1474
+     "count": 17642,
+     "share": 0.1478
     },
     {
      "type": "Noise - Residential",
-     "count": 10943,
-     "share": 0.0922
+     "count": 11072,
+     "share": 0.0928
     },
     {
      "type": "Illegal Parking",
-     "count": 10362,
-     "share": 0.0873
+     "count": 10355,
+     "share": 0.0868
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 6003,
-     "share": 0.0506
+     "count": 5829,
+     "share": 0.0488
     },
     {
      "type": "PLUMBING",
-     "count": 4183,
-     "share": 0.0352
+     "count": 4078,
+     "share": 0.0342
     },
     {
      "type": "PAINT/PLASTER",
-     "count": 4174,
-     "share": 0.0352
+     "count": 4068,
+     "share": 0.0341
     },
     {
      "type": "DOOR/WINDOW",
-     "count": 2926,
-     "share": 0.0246
+     "count": 2836,
+     "share": 0.0238
     },
     {
      "type": "Noise - Vehicle",
-     "count": 2637,
-     "share": 0.0222
+     "count": 2674,
+     "share": 0.0224
     },
     {
      "type": "Noise - Commercial",
-     "count": 2499,
-     "share": 0.0211
+     "count": 2552,
+     "share": 0.0214
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 17500,
-     "x_citywide": 3.33
+     "count": 17642,
+     "x_citywide": 3.32
     },
     {
      "type": "FLOORING/STAIRS",
-     "count": 2175,
+     "count": 2114,
      "x_citywide": 2.35
     },
     {
      "type": "Drug Activity",
-     "count": 614,
-     "x_citywide": 2.3
+     "count": 611,
+     "x_citywide": 2.28
     }
    ]
   },
@@ -3246,74 +3246,74 @@
    "id": "Queens CD1",
    "name": "Astoria & Long Island City",
    "borough": "Queens",
-   "total": 103106,
+   "total": 104296,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 25792,
-     "share": 0.2502
+     "count": 26286,
+     "share": 0.252
     },
     {
      "type": "Noise - Residential",
-     "count": 8538,
-     "share": 0.0828
+     "count": 8608,
+     "share": 0.0825
     },
     {
      "type": "Blocked Driveway",
-     "count": 7721,
-     "share": 0.0749
+     "count": 7770,
+     "share": 0.0745
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 4656,
-     "share": 0.0452
+     "count": 4436,
+     "share": 0.0425
     },
     {
      "type": "GENERAL",
-     "count": 4202,
-     "share": 0.0408
+     "count": 4183,
+     "share": 0.0401
     },
     {
      "type": "Street Condition",
-     "count": 3589,
-     "share": 0.0348
+     "count": 3584,
+     "share": 0.0344
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3274,
+     "count": 3319,
      "share": 0.0318
     },
     {
      "type": "Dirty Condition",
-     "count": 2442,
-     "share": 0.0237
+     "count": 2461,
+     "share": 0.0236
     },
     {
      "type": "Noise - Commercial",
-     "count": 2392,
-     "share": 0.0232
+     "count": 2428,
+     "share": 0.0233
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 2238,
-     "share": 0.0217
+     "count": 2188,
+     "share": 0.021
     }
    ],
    "distinctive": [
     {
      "type": "GENERAL",
-     "count": 4202,
-     "x_citywide": 3.58
+     "count": 4183,
+     "x_citywide": 3.62
+    },
+    {
+     "type": "General",
+     "count": 278,
+     "x_citywide": 3.49
     },
     {
      "type": "Illegal Tree Damage",
-     "count": 632,
-     "x_citywide": 3.41
-    },
-    {
-     "type": "Rodent",
-     "count": 1345,
-     "x_citywide": 1.92
+     "count": 634,
+     "x_citywide": 3.37
     }
    ]
   },
@@ -3321,74 +3321,74 @@
    "id": "Queens CD2",
    "name": "Sunnyside & Woodside",
    "borough": "Queens",
-   "total": 67928,
+   "total": 68496,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 23356,
-     "share": 0.3438
+     "count": 23593,
+     "share": 0.3444
     },
     {
      "type": "Blocked Driveway",
-     "count": 3992,
-     "share": 0.0588
+     "count": 4034,
+     "share": 0.0589
     },
     {
      "type": "Noise - Residential",
-     "count": 3836,
-     "share": 0.0565
+     "count": 3845,
+     "share": 0.0561
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3602,
-     "share": 0.053
+     "count": 3464,
+     "share": 0.0506
     },
     {
      "type": "Street Condition",
-     "count": 3377,
-     "share": 0.0497
-    },
-    {
-     "type": "Traffic Signal Condition",
-     "count": 1675,
-     "share": 0.0247
+     "count": 3374,
+     "share": 0.0493
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1547,
-     "share": 0.0228
+     "count": 1686,
+     "share": 0.0246
+    },
+    {
+     "type": "Traffic Signal Condition",
+     "count": 1673,
+     "share": 0.0244
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1301,
-     "share": 0.0192
+     "count": 1293,
+     "share": 0.0189
     },
     {
      "type": "Noise",
-     "count": 1243,
-     "share": 0.0183
+     "count": 1249,
+     "share": 0.0182
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1228,
-     "share": 0.0181
+     "count": 1206,
+     "share": 0.0176
     }
    ],
    "distinctive": [
     {
      "type": "Smoking or Vaping",
-     "count": 314,
-     "x_citywide": 2.25
+     "count": 315,
+     "x_citywide": 2.24
     },
     {
      "type": "Illegal Parking",
-     "count": 23356,
-     "x_citywide": 2.17
+     "count": 23593,
+     "x_citywide": 2.16
     },
     {
      "type": "Indoor Air Quality",
-     "count": 400,
-     "x_citywide": 2.1
+     "count": 402,
+     "x_citywide": 2.08
     }
    ]
   },
@@ -3396,74 +3396,74 @@
    "id": "Queens CD3",
    "name": "Jackson Heights & East Elmhurst",
    "borough": "Queens",
-   "total": 66282,
+   "total": 66720,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 13418,
-     "share": 0.2024
+     "count": 13465,
+     "share": 0.2018
     },
     {
      "type": "Blocked Driveway",
-     "count": 7696,
-     "share": 0.1161
+     "count": 7742,
+     "share": 0.116
     },
     {
      "type": "Noise - Residential",
-     "count": 5022,
-     "share": 0.0758
+     "count": 5096,
+     "share": 0.0764
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 4464,
-     "share": 0.0673
+     "count": 4257,
+     "share": 0.0638
     },
     {
      "type": "Noise - Vehicle",
-     "count": 3192,
-     "share": 0.0482
+     "count": 3237,
+     "share": 0.0485
     },
     {
      "type": "Street Condition",
-     "count": 2596,
-     "share": 0.0392
+     "count": 2585,
+     "share": 0.0387
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2397,
-     "share": 0.0362
+     "count": 2420,
+     "share": 0.0363
     },
     {
      "type": "Vendor Enforcement",
-     "count": 1503,
-     "share": 0.0227
+     "count": 1557,
+     "share": 0.0233
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1427,
-     "share": 0.0215
+     "count": 1394,
+     "share": 0.0209
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 1166,
-     "share": 0.0176
+     "count": 1163,
+     "share": 0.0174
     }
    ],
    "distinctive": [
     {
      "type": "Noise - Park",
-     "count": 605,
-     "x_citywide": 4.44
+     "count": 620,
+     "x_citywide": 4.49
     },
     {
      "type": "Vendor Enforcement",
-     "count": 1503,
-     "x_citywide": 3.78
+     "count": 1557,
+     "x_citywide": 3.85
     },
     {
      "type": "Noise - Vehicle",
-     "count": 3192,
-     "x_citywide": 3.62
+     "count": 3237,
+     "x_citywide": 3.64
     }
    ]
   },
@@ -3471,73 +3471,73 @@
    "id": "Queens CD4",
    "name": "Elmhurst & Corona",
    "borough": "Queens",
-   "total": 48546,
+   "total": 48651,
    "top": [
     {
      "type": "Blocked Driveway",
-     "count": 7404,
-     "share": 0.1525
+     "count": 7431,
+     "share": 0.1527
     },
     {
      "type": "Illegal Parking",
-     "count": 6857,
-     "share": 0.1412
+     "count": 6883,
+     "share": 0.1415
     },
     {
      "type": "Noise - Residential",
-     "count": 5550,
-     "share": 0.1143
+     "count": 5573,
+     "share": 0.1146
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3833,
-     "share": 0.079
+     "count": 3638,
+     "share": 0.0748
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1909,
-     "share": 0.0393
+     "count": 1922,
+     "share": 0.0395
     },
     {
      "type": "Street Condition",
-     "count": 1897,
-     "share": 0.0391
+     "count": 1899,
+     "share": 0.039
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1571,
-     "share": 0.0324
+     "count": 1542,
+     "share": 0.0317
     },
     {
      "type": "Water System",
-     "count": 896,
-     "share": 0.0185
+     "count": 873,
+     "share": 0.0179
     },
     {
      "type": "PLUMBING",
-     "count": 804,
-     "share": 0.0166
+     "count": 789,
+     "share": 0.0162
     },
     {
      "type": "Noise - Commercial",
-     "count": 717,
-     "share": 0.0148
+     "count": 716,
+     "share": 0.0147
     }
    ],
    "distinctive": [
     {
      "type": "Drug Activity",
-     "count": 638,
-     "x_citywide": 5.85
+     "count": 633,
+     "x_citywide": 5.79
     },
     {
      "type": "Blocked Driveway",
-     "count": 7404,
-     "x_citywide": 3.09
+     "count": 7431,
+     "x_citywide": 3.08
     },
     {
      "type": "Sewer Maintenance",
-     "count": 310,
+     "count": 324,
      "x_citywide": 1.52
     }
    ]
@@ -3546,74 +3546,74 @@
    "id": "Queens CD5",
    "name": "Ridgewood, Maspeth & Middle Village",
    "borough": "Queens",
-   "total": 84463,
+   "total": 84985,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 24340,
-     "share": 0.2882
+     "count": 24549,
+     "share": 0.2889
     },
     {
      "type": "Blocked Driveway",
-     "count": 8356,
-     "share": 0.0989
+     "count": 8374,
+     "share": 0.0985
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 4826,
+     "count": 4850,
      "share": 0.0571
     },
     {
      "type": "Noise - Residential",
-     "count": 4594,
-     "share": 0.0544
+     "count": 4617,
+     "share": 0.0543
     },
     {
      "type": "Street Condition",
-     "count": 3859,
+     "count": 3885,
      "share": 0.0457
     },
     {
      "type": "Snow or Ice",
-     "count": 1936,
-     "share": 0.0229
+     "count": 1934,
+     "share": 0.0228
     },
     {
      "type": "Noise - Commercial",
-     "count": 1902,
+     "count": 1913,
      "share": 0.0225
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 1850,
-     "share": 0.0219
+     "count": 1765,
+     "share": 0.0208
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1715,
+     "count": 1726,
      "share": 0.0203
     },
     {
-     "type": "Water System",
-     "count": 1558,
-     "share": 0.0184
+     "type": "Traffic Signal Condition",
+     "count": 1528,
+     "share": 0.018
     }
    ],
    "distinctive": [
     {
      "type": "Abandoned Vehicle",
-     "count": 4826,
-     "x_citywide": 3.09
+     "count": 4850,
+     "x_citywide": 3.06
     },
     {
      "type": "Illegal Posting",
-     "count": 257,
-     "x_citywide": 2.17
+     "count": 254,
+     "x_citywide": 2.12
     },
     {
      "type": "Blocked Driveway",
-     "count": 8356,
-     "x_citywide": 2.0
+     "count": 8374,
+     "x_citywide": 1.99
     }
    ]
   },
@@ -3621,74 +3621,74 @@
    "id": "Queens CD6",
    "name": "Forest Hills & Rego Park",
    "borough": "Queens",
-   "total": 41288,
+   "total": 41458,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 6707,
-     "share": 0.1624
+     "count": 6702,
+     "share": 0.1617
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3872,
-     "share": 0.0938
+     "count": 3700,
+     "share": 0.0892
     },
     {
      "type": "Noise - Residential",
-     "count": 3522,
-     "share": 0.0853
+     "count": 3578,
+     "share": 0.0863
     },
     {
      "type": "Blocked Driveway",
-     "count": 2422,
-     "share": 0.0587
+     "count": 2415,
+     "share": 0.0583
     },
     {
      "type": "Street Condition",
-     "count": 2349,
+     "count": 2357,
      "share": 0.0569
     },
     {
      "type": "Non-Emergency Police Matter",
-     "count": 1668,
-     "share": 0.0404
+     "count": 1667,
+     "share": 0.0402
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1147,
-     "share": 0.0278
+     "count": 1113,
+     "share": 0.0268
     },
     {
      "type": "Snow or Ice",
-     "count": 956,
-     "share": 0.0232
+     "count": 955,
+     "share": 0.023
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 873,
-     "share": 0.0211
+     "count": 867,
+     "share": 0.0209
     },
     {
      "type": "Damaged Tree",
-     "count": 818,
-     "share": 0.0198
+     "count": 823,
+     "share": 0.0199
     }
    ],
    "distinctive": [
     {
      "type": "Non-Emergency Police Matter",
-     "count": 1668,
-     "x_citywide": 6.77
+     "count": 1667,
+     "x_citywide": 6.75
     },
     {
      "type": "Indoor Air Quality",
      "count": 244,
-     "x_citywide": 2.11
+     "x_citywide": 2.09
     },
     {
      "type": "Food Establishment",
-     "count": 298,
-     "x_citywide": 1.96
+     "count": 307,
+     "x_citywide": 2.0
     }
    ]
   },
@@ -3696,74 +3696,74 @@
    "id": "Queens CD7",
    "name": "Flushing & Whitestone",
    "borough": "Queens",
-   "total": 87804,
+   "total": 88227,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 16788,
-     "share": 0.1912
+     "count": 16769,
+     "share": 0.1901
     },
     {
      "type": "Blocked Driveway",
-     "count": 8900,
-     "share": 0.1014
+     "count": 8967,
+     "share": 0.1016
     },
     {
      "type": "Noise - Residential",
-     "count": 7853,
-     "share": 0.0894
+     "count": 7870,
+     "share": 0.0892
     },
     {
      "type": "Street Condition",
-     "count": 4511,
+     "count": 4531,
      "share": 0.0514
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 3767,
-     "share": 0.0429
+     "count": 3577,
+     "share": 0.0405
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 3353,
-     "share": 0.0382
+     "count": 3393,
+     "share": 0.0385
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 3267,
-     "share": 0.0372
+     "count": 3319,
+     "share": 0.0376
     },
     {
      "type": "Dirty Condition",
      "count": 2110,
-     "share": 0.024
+     "share": 0.0239
     },
     {
      "type": "Damaged Tree",
-     "count": 1801,
-     "share": 0.0205
+     "count": 1831,
+     "share": 0.0208
     },
     {
      "type": "Building/Use",
-     "count": 1762,
-     "share": 0.0201
+     "count": 1758,
+     "share": 0.0199
     }
    ],
    "distinctive": [
     {
      "type": "Illegal Posting",
-     "count": 847,
+     "count": 857,
      "x_citywide": 6.89
     },
     {
      "type": "Curb Condition",
-     "count": 875,
-     "x_citywide": 4.53
+     "count": 874,
+     "x_citywide": 4.48
     },
     {
      "type": "Building/Use",
-     "count": 1762,
-     "x_citywide": 3.1
+     "count": 1758,
+     "x_citywide": 3.05
     }
    ]
   },
@@ -3771,74 +3771,74 @@
    "id": "Queens CD8",
    "name": "Fresh Meadows & Briarwood",
    "borough": "Queens",
-   "total": 73907,
+   "total": 73512,
    "top": [
     {
      "type": "Noise - Vehicle",
-     "count": 10723,
-     "share": 0.1451
+     "count": 10517,
+     "share": 0.1431
     },
     {
      "type": "Illegal Parking",
-     "count": 9331,
-     "share": 0.1263
+     "count": 9204,
+     "share": 0.1252
     },
     {
      "type": "Noise - Residential",
-     "count": 7218,
-     "share": 0.0977
+     "count": 7190,
+     "share": 0.0978
     },
     {
      "type": "Street Condition",
-     "count": 3970,
-     "share": 0.0537
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 3447,
-     "share": 0.0466
+     "count": 3959,
+     "share": 0.0539
     },
     {
      "type": "Blocked Driveway",
-     "count": 3274,
+     "count": 3275,
+     "share": 0.0446
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 3257,
      "share": 0.0443
     },
     {
      "type": "Drug Activity",
-     "count": 2160,
-     "share": 0.0292
-    },
-    {
-     "type": "Traffic",
-     "count": 1623,
-     "share": 0.022
+     "count": 2104,
+     "share": 0.0286
     },
     {
      "type": "Noise",
-     "count": 1604,
-     "share": 0.0217
+     "count": 1714,
+     "share": 0.0233
     },
     {
-     "type": "Noise - House of Worship",
-     "count": 1594,
-     "share": 0.0216
+     "type": "Traffic",
+     "count": 1577,
+     "share": 0.0215
+    },
+    {
+     "type": "UNSANITARY CONDITION",
+     "count": 1556,
+     "share": 0.0212
     }
    ],
    "distinctive": [
     {
      "type": "Noise - House of Worship",
-     "count": 1594,
-     "x_citywide": 33.28
+     "count": 1536,
+     "x_citywide": 32.87
     },
     {
      "type": "Drug Activity",
-     "count": 2160,
-     "x_citywide": 13.01
+     "count": 2104,
+     "x_citywide": 12.74
     },
     {
      "type": "Noise - Vehicle",
-     "count": 10723,
-     "x_citywide": 10.91
+     "count": 10517,
+     "x_citywide": 10.73
     }
    ]
   },
@@ -3846,74 +3846,74 @@
    "id": "Queens CD9",
    "name": "Kew Gardens, Woodhaven & Richmond Hill",
    "borough": "Queens",
-   "total": 68577,
+   "total": 68803,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 18264,
-     "share": 0.2663
+     "count": 18359,
+     "share": 0.2668
     },
     {
      "type": "Blocked Driveway",
-     "count": 9126,
+     "count": 9160,
      "share": 0.1331
     },
     {
      "type": "Noise - Residential",
-     "count": 6470,
-     "share": 0.0943
+     "count": 6500,
+     "share": 0.0945
     },
     {
      "type": "Street Condition",
-     "count": 3060,
-     "share": 0.0446
+     "count": 3049,
+     "share": 0.0443
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2744,
-     "share": 0.04
+     "count": 2773,
+     "share": 0.0403
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2286,
-     "share": 0.0333
+     "count": 2191,
+     "share": 0.0318
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1201,
-     "share": 0.0175
+     "count": 1218,
+     "share": 0.0177
     },
     {
      "type": "Traffic Signal Condition",
-     "count": 1192,
-     "share": 0.0174
+     "count": 1203,
+     "share": 0.0175
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1192,
-     "share": 0.0174
+     "count": 1182,
+     "share": 0.0172
     },
     {
-     "type": "UNSANITARY CONDITION",
-     "count": 1127,
-     "share": 0.0164
+     "type": "Damaged Tree",
+     "count": 1120,
+     "share": 0.0163
     }
    ],
    "distinctive": [
     {
      "type": "Blocked Driveway",
-     "count": 9126,
+     "count": 9160,
      "x_citywide": 2.69
     },
     {
      "type": "Sewer",
-     "count": 721,
-     "x_citywide": 2.17
+     "count": 712,
+     "x_citywide": 2.18
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2744,
-     "x_citywide": 2.17
+     "count": 2773,
+     "x_citywide": 2.16
     }
    ]
   },
@@ -3921,74 +3921,74 @@
    "id": "Queens CD10",
    "name": "Howard Beach & Ozone Park",
    "borough": "Queens",
-   "total": 69751,
+   "total": 70247,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 13692,
-     "share": 0.1963
+     "count": 13721,
+     "share": 0.1953
     },
     {
      "type": "Blocked Driveway",
-     "count": 7537,
-     "share": 0.1081
+     "count": 7585,
+     "share": 0.108
     },
     {
      "type": "Noise - Residential",
-     "count": 7359,
-     "share": 0.1055
+     "count": 7394,
+     "share": 0.1053
     },
     {
      "type": "Building/Use",
-     "count": 4881,
-     "share": 0.07
+     "count": 5095,
+     "share": 0.0725
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 4065,
-     "share": 0.0583
+     "count": 4046,
+     "share": 0.0576
     },
     {
      "type": "Street Condition",
-     "count": 3464,
-     "share": 0.0497
+     "count": 3485,
+     "share": 0.0496
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 2172,
-     "share": 0.0311
+     "count": 2202,
+     "share": 0.0313
     },
     {
      "type": "General Construction/Plumbing",
-     "count": 1601,
-     "share": 0.023
+     "count": 1594,
+     "share": 0.0227
     },
     {
      "type": "Noise - Vehicle",
-     "count": 1292,
-     "share": 0.0185
+     "count": 1315,
+     "share": 0.0187
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1191,
-     "share": 0.0171
+     "count": 1175,
+     "share": 0.0167
     }
    ],
    "distinctive": [
     {
      "type": "Building/Use",
-     "count": 4881,
-     "x_citywide": 10.8
+     "count": 5095,
+     "x_citywide": 11.1
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 4065,
-     "x_citywide": 3.15
+     "count": 4046,
+     "x_citywide": 3.09
     },
     {
      "type": "Obstruction",
      "count": 1083,
-     "x_citywide": 2.78
+     "x_citywide": 2.75
     }
    ]
   },
@@ -3996,73 +3996,73 @@
    "id": "Queens CD11",
    "name": "Bayside & Little Neck",
    "borough": "Queens",
-   "total": 36786,
+   "total": 37063,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 7839,
-     "share": 0.2131
+     "count": 7905,
+     "share": 0.2133
     },
     {
      "type": "Street Condition",
-     "count": 4031,
-     "share": 0.1096
-    },
-    {
-     "type": "Noise - Residential",
-     "count": 1776,
-     "share": 0.0483
+     "count": 4046,
+     "share": 0.1092
     },
     {
      "type": "Damaged Tree",
-     "count": 1740,
-     "share": 0.0473
+     "count": 1779,
+     "share": 0.048
+    },
+    {
+     "type": "Noise - Residential",
+     "count": 1774,
+     "share": 0.0479
     },
     {
      "type": "Blocked Driveway",
-     "count": 1731,
+     "count": 1745,
      "share": 0.0471
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1645,
-     "share": 0.0447
+     "count": 1652,
+     "share": 0.0446
     },
     {
      "type": "Water System",
-     "count": 1149,
-     "share": 0.0312
+     "count": 1105,
+     "share": 0.0298
     },
     {
      "type": "Snow or Ice",
-     "count": 1025,
-     "share": 0.0279
+     "count": 1021,
+     "share": 0.0275
     },
     {
      "type": "Overgrown Tree/Branches",
-     "count": 974,
+     "count": 983,
      "share": 0.0265
     },
     {
      "type": "Street Light Condition",
-     "count": 717,
-     "share": 0.0195
+     "count": 742,
+     "share": 0.02
     }
    ],
    "distinctive": [
     {
      "type": "Dead/Dying Tree",
-     "count": 528,
-     "x_citywide": 4.94
+     "count": 532,
+     "x_citywide": 4.91
     },
     {
      "type": "Root/Sewer/Sidewalk Condition",
-     "count": 425,
-     "x_citywide": 4.5
+     "count": 429,
+     "x_citywide": 4.49
     },
     {
      "type": "Overgrown Tree/Branches",
-     "count": 974,
+     "count": 983,
      "x_citywide": 4.4
     }
    ]
@@ -4071,73 +4071,73 @@
    "id": "Queens CD12",
    "name": "Jamaica & Hollis",
    "borough": "Queens",
-   "total": 98779,
+   "total": 99266,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 11309,
-     "share": 0.1145
+     "count": 11348,
+     "share": 0.1143
     },
     {
      "type": "Blocked Driveway",
-     "count": 8830,
-     "share": 0.0894
+     "count": 8853,
+     "share": 0.0892
     },
     {
      "type": "Noise - Residential",
-     "count": 8495,
-     "share": 0.086
+     "count": 8546,
+     "share": 0.0861
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 5486,
-     "share": 0.0555
+     "count": 5333,
+     "share": 0.0537
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 5182,
-     "share": 0.0525
+     "count": 4906,
+     "share": 0.0494
     },
     {
      "type": "Street Condition",
-     "count": 4891,
-     "share": 0.0495
+     "count": 4902,
+     "share": 0.0494
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 4255,
-     "share": 0.0431
+     "count": 4307,
+     "share": 0.0434
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 3058,
-     "share": 0.031
+     "count": 2973,
+     "share": 0.0299
     },
     {
      "type": "Derelict Vehicles",
-     "count": 2380,
-     "share": 0.0241
+     "count": 2376,
+     "share": 0.0239
     },
     {
-     "type": "Water System",
-     "count": 2020,
-     "share": 0.0204
+     "type": "Snow or Ice",
+     "count": 2011,
+     "share": 0.0203
     }
    ],
    "distinctive": [
     {
      "type": "Obstruction",
-     "count": 1588,
-     "x_citywide": 2.87
+     "count": 1602,
+     "x_citywide": 2.88
     },
     {
      "type": "Derelict Vehicles",
-     "count": 2380,
+     "count": 2376,
      "x_citywide": 2.71
     },
     {
      "type": "Sewer",
-     "count": 1288,
+     "count": 1270,
      "x_citywide": 2.69
     }
    ]
@@ -4146,74 +4146,74 @@
    "id": "Queens CD13",
    "name": "Queens Village & Rosedale",
    "borough": "Queens",
-   "total": 59438,
+   "total": 59688,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 8330,
-     "share": 0.1401
+     "count": 8386,
+     "share": 0.1405
     },
     {
      "type": "Street Condition",
-     "count": 5427,
-     "share": 0.0913
+     "count": 5473,
+     "share": 0.0917
     },
     {
      "type": "Noise - Residential",
-     "count": 4870,
-     "share": 0.0819
+     "count": 4824,
+     "share": 0.0808
     },
     {
      "type": "Blocked Driveway",
-     "count": 3495,
+     "count": 3509,
      "share": 0.0588
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 3126,
-     "share": 0.0526
+     "count": 3147,
+     "share": 0.0527
     },
     {
      "type": "Damaged Tree",
-     "count": 2335,
-     "share": 0.0393
+     "count": 2358,
+     "share": 0.0395
     },
     {
      "type": "Water System",
-     "count": 1701,
-     "share": 0.0286
+     "count": 1646,
+     "share": 0.0276
     },
     {
      "type": "Overgrown Tree/Branches",
-     "count": 1429,
+     "count": 1435,
      "share": 0.024
     },
     {
      "type": "Derelict Vehicles",
-     "count": 1361,
-     "share": 0.0229
+     "count": 1351,
+     "share": 0.0226
     },
     {
      "type": "Illegal Dumping",
-     "count": 1309,
+     "count": 1314,
      "share": 0.022
     }
    ],
    "distinctive": [
     {
      "type": "Root/Sewer/Sidewalk Condition",
-     "count": 699,
-     "x_citywide": 4.58
+     "count": 707,
+     "x_citywide": 4.59
     },
     {
      "type": "Sewer",
-     "count": 1168,
-     "x_citywide": 4.05
+     "count": 1144,
+     "x_citywide": 4.03
     },
     {
      "type": "Overgrown Tree/Branches",
-     "count": 1429,
-     "x_citywide": 4.0
+     "count": 1435,
+     "x_citywide": 3.98
     }
    ]
   },
@@ -4221,74 +4221,74 @@
    "id": "Queens CD14",
    "name": "The Rockaways",
    "borough": "Queens",
-   "total": 42384,
+   "total": 42516,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 6565,
-     "share": 0.1549
+     "count": 6577,
+     "share": 0.1547
     },
     {
      "type": "Noise - Residential",
-     "count": 4798,
+     "count": 4812,
      "share": 0.1132
     },
     {
      "type": "HEAT/HOT WATER",
-     "count": 2600,
-     "share": 0.0613
+     "count": 2454,
+     "share": 0.0577
     },
     {
      "type": "Street Condition",
-     "count": 2200,
+     "count": 2206,
      "share": 0.0519
     },
     {
      "type": "UNSANITARY CONDITION",
-     "count": 1883,
-     "share": 0.0444
+     "count": 1828,
+     "share": 0.043
     },
     {
      "type": "Blocked Driveway",
-     "count": 1774,
-     "share": 0.0419
+     "count": 1769,
+     "share": 0.0416
     },
     {
      "type": "Noise - Street/Sidewalk",
-     "count": 1668,
+     "count": 1677,
      "share": 0.0394
     },
     {
      "type": "Snow or Ice",
-     "count": 1208,
-     "share": 0.0285
+     "count": 1207,
+     "share": 0.0284
     },
     {
      "type": "PLUMBING",
-     "count": 1172,
-     "share": 0.0277
+     "count": 1147,
+     "share": 0.027
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 875,
-     "share": 0.0206
+     "count": 878,
+     "share": 0.0207
     }
    ],
    "distinctive": [
     {
      "type": "Urinating in Public",
-     "count": 229,
-     "x_citywide": 12.42
+     "count": 231,
+     "x_citywide": 12.48
     },
     {
      "type": "Sewer Maintenance",
-     "count": 363,
-     "x_citywide": 2.03
+     "count": 384,
+     "x_citywide": 2.07
     },
     {
      "type": "Sewer",
-     "count": 410,
-     "x_citywide": 2.0
+     "count": 401,
+     "x_citywide": 1.98
     }
    ]
   },
@@ -4296,74 +4296,74 @@
    "id": "Staten Island CD1",
    "name": "North Shore (St. George)",
    "borough": "Staten Island",
-   "total": 67680,
+   "total": 68135,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 6669,
-     "share": 0.0985
+     "count": 6742,
+     "share": 0.099
     },
     {
      "type": "Snow or Ice",
-     "count": 6313,
-     "share": 0.0933
+     "count": 6311,
+     "share": 0.0926
     },
     {
      "type": "Noise - Residential",
-     "count": 6008,
-     "share": 0.0888
+     "count": 6065,
+     "share": 0.089
     },
     {
      "type": "Blocked Driveway",
      "count": 3129,
-     "share": 0.0462
+     "share": 0.0459
     },
     {
      "type": "Missed Collection",
-     "count": 2759,
-     "share": 0.0408
+     "count": 2784,
+     "share": 0.0409
     },
     {
      "type": "Street Condition",
-     "count": 2606,
-     "share": 0.0385
-    },
-    {
-     "type": "HEAT/HOT WATER",
-     "count": 2590,
-     "share": 0.0383
+     "count": 2668,
+     "share": 0.0392
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 2588,
-     "share": 0.0382
+     "count": 2607,
+     "share": 0.0383
+    },
+    {
+     "type": "HEAT/HOT WATER",
+     "count": 2513,
+     "share": 0.0369
     },
     {
      "type": "Street Light Condition",
-     "count": 2341,
-     "share": 0.0346
+     "count": 2335,
+     "share": 0.0343
     },
     {
-     "type": "UNSANITARY CONDITION",
-     "count": 2014,
-     "share": 0.0298
+     "type": "Noise - Street/Sidewalk",
+     "count": 1974,
+     "share": 0.029
     }
    ],
    "distinctive": [
     {
      "type": "Snow or Ice",
-     "count": 6313,
-     "x_citywide": 5.8
+     "count": 6311,
+     "x_citywide": 5.78
     },
     {
      "type": "Missed Collection",
-     "count": 2759,
-     "x_citywide": 4.57
+     "count": 2784,
+     "x_citywide": 4.55
     },
     {
      "type": "Street Light Condition",
-     "count": 2341,
-     "x_citywide": 3.35
+     "count": 2335,
+     "x_citywide": 3.28
     }
    ]
   },
@@ -4371,73 +4371,73 @@
    "id": "Staten Island CD2",
    "name": "Mid-Island",
    "borough": "Staten Island",
-   "total": 43722,
+   "total": 43822,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 5481,
-     "share": 0.1254
+     "count": 5456,
+     "share": 0.1245
     },
     {
      "type": "Snow or Ice",
-     "count": 3951,
-     "share": 0.0904
+     "count": 3949,
+     "share": 0.0901
     },
     {
      "type": "Street Condition",
-     "count": 3361,
-     "share": 0.0769
+     "count": 3398,
+     "share": 0.0775
     },
     {
      "type": "Noise - Residential",
-     "count": 3190,
-     "share": 0.073
+     "count": 3209,
+     "share": 0.0732
     },
     {
      "type": "Street Light Condition",
-     "count": 1937,
-     "share": 0.0443
+     "count": 1948,
+     "share": 0.0445
     },
     {
      "type": "Blocked Driveway",
-     "count": 1828,
+     "count": 1833,
      "share": 0.0418
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1511,
-     "share": 0.0346
+     "count": 1523,
+     "share": 0.0348
     },
     {
      "type": "Damaged Tree",
-     "count": 1453,
-     "share": 0.0332
+     "count": 1482,
+     "share": 0.0338
     },
     {
      "type": "Water System",
-     "count": 1388,
-     "share": 0.0317
+     "count": 1368,
+     "share": 0.0312
     },
     {
      "type": "Missed Collection",
-     "count": 1117,
-     "share": 0.0255
+     "count": 1132,
+     "share": 0.0258
     }
    ],
    "distinctive": [
     {
      "type": "Snow or Ice",
-     "count": 3951,
+     "count": 3949,
      "x_citywide": 5.62
     },
     {
      "type": "Street Light Condition",
-     "count": 1937,
-     "x_citywide": 4.29
+     "count": 1948,
+     "x_citywide": 4.25
     },
     {
      "type": "Root/Sewer/Sidewalk Condition",
-     "count": 468,
+     "count": 471,
      "x_citywide": 4.17
     }
    ]
@@ -4446,74 +4446,74 @@
    "id": "Staten Island CD3",
    "name": "South Shore",
    "borough": "Staten Island",
-   "total": 49600,
+   "total": 49728,
    "top": [
     {
      "type": "Illegal Parking",
-     "count": 5814,
-     "share": 0.1172
+     "count": 5804,
+     "share": 0.1167
     },
     {
      "type": "Snow or Ice",
-     "count": 4666,
-     "share": 0.0941
+     "count": 4658,
+     "share": 0.0937
     },
     {
      "type": "Street Condition",
-     "count": 4072,
-     "share": 0.0821
+     "count": 4086,
+     "share": 0.0822
     },
     {
      "type": "Damaged Tree",
-     "count": 2738,
-     "share": 0.0552
+     "count": 2780,
+     "share": 0.0559
     },
     {
      "type": "Noise - Residential",
-     "count": 2412,
-     "share": 0.0486
+     "count": 2433,
+     "share": 0.0489
     },
     {
      "type": "Street Light Condition",
-     "count": 1795,
-     "share": 0.0362
+     "count": 1819,
+     "share": 0.0366
     },
     {
      "type": "Abandoned Vehicle",
-     "count": 1699,
-     "share": 0.0343
+     "count": 1711,
+     "share": 0.0344
     },
     {
      "type": "Overgrown Tree/Branches",
-     "count": 1525,
-     "share": 0.0307
-    },
-    {
-     "type": "Dirty Condition",
-     "count": 1496,
-     "share": 0.0302
+     "count": 1531,
+     "share": 0.0308
     },
     {
      "type": "Missed Collection",
-     "count": 1490,
-     "share": 0.03
+     "count": 1488,
+     "share": 0.0299
+    },
+    {
+     "type": "Dirty Condition",
+     "count": 1467,
+     "share": 0.0295
     }
    ],
    "distinctive": [
     {
      "type": "Illegal Posting",
-     "count": 735,
-     "x_citywide": 10.58
+     "count": 745,
+     "x_citywide": 10.63
     },
     {
      "type": "Root/Sewer/Sidewalk Condition",
-     "count": 796,
-     "x_citywide": 6.25
+     "count": 801,
+     "x_citywide": 6.24
     },
     {
      "type": "Snow or Ice",
-     "count": 4666,
-     "x_citywide": 5.85
+     "count": 4658,
+     "x_citywide": 5.84
     }
    ]
   }

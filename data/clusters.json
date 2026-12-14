@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:40:48+00:00",
+ "generated_at": "2026-12-14T19:29:06+00:00",
  "clusters": [
   {
    "id": "e80d7d09ce",
@@ -59,10 +59,10 @@
     }
    ],
    "scores": {
-    "content": 6.56,
+    "content": 6.55,
     "demand": 10.0,
     "answerability": 4,
-    "freshness": 1.09,
+    "freshness": 0.98,
     "demand_parts": {
      "engagement": 10.0,
      "times_asked": 10.0,
@@ -131,10 +131,10 @@
     }
    ],
    "scores": {
-    "content": 6.48,
+    "content": 6.47,
     "demand": 10.0,
     "answerability": 4,
-    "freshness": 0.54,
+    "freshness": 0.48,
     "demand_parts": {
      "engagement": 10.0,
      "times_asked": 10.0,
